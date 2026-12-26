@@ -560,7 +560,7 @@
                 '<div class="mono" style="font-size:0.74rem;color:rgba(241,245,249,0.9);margin-bottom:4px;">' + escapeHtml(item.sku + ' | STT ' + sttStr) + '</div>' +
                 '<div class="sku-detail-formula-lg">' + escapeHtml(item.formula) + '</div>' +
               '</div>' +
-              '<span class="sku-badge" style="background:rgba(255,255,255,0.92);color:#151B26;border:none;">' + escapeHtml(item.unNumber) + '</span>' +
+              '<span class="sku-badge" style="background:rgba(13,15,20,0.88);color:#F0CF7B;border:1px solid rgba(212,168,75,0.45);">' + escapeHtml(item.unNumber) + '</span>' +
             '</div>' +
           '</div>' +
           '<div class="sku-detail-meta-strip">' +
