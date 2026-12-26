@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dự Án Tiêu Biểu &amp; Đánh Giá Kỹ Sư | Altara Gas Solutions</title>
+  <meta name="description" content="Các mô hình cung ứng khí tinh khiết, khí chuẩn hiệu chuẩn CEMS, phòng thí nghiệm nghiên cứu và trạm điện cao thế GIS SF6 triển khai toàn quốc." />
+  <link rel="icon" type="image/png" href="assets/images/logo-altara-white.png" />
+
+  <!-- Google Fonts: Roboto + Roboto Mono (Full Vietnamese Diacritics) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&amp;family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&amp;subset=vietnamese&amp;display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <!-- ========================================================================
+       SHARED STICKY HEADER & REAL MULTI-PAGE NAVIGATION
+       ======================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Altara Gas Solutions">
+        <span class="brand-emblem-white">
+          <img src="assets/images/logo-altara-white.png" alt="Altara Gas Solutions Emblem" />
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name">ALTARA <span>GAS SOLUTIONS</span></span>
+          <span class="brand-sub" data-i18n="nav.brandSub">PRECISION GAS &amp; METROLOGY</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <div class="nav-item">
+          <a href="index.html" class="nav-link" data-i18n="nav.home">Trang chủ</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="gioi-thieu.html" class="nav-link">
+            <span data-i18n="nav.about">Giới thiệu</span>
+            <span class="nav-caret">▾</span>
+          </a>
+          <div class="nav-dropdown">
+            <a href="gioi-thieu.html#capabilities" class="drop-link">
+              <span>Năng lực &amp; Tiêu chuẩn ISO</span>
+              <span class="drop-meta">ISO/IEC 17025 • ISO 17034 • NIST</span>
+            </a>
+            <a href="gioi-thieu.html#process" class="drop-link">
+              <span data-i18n="nav.aboutProcess">Quy trình kiểm định &amp; nạp khí ISO</span>
+              <span class="drop-meta">4-STAGE GRAVIMETRIC ISO 6142-1</span>
+            </a>
+            <a href="gioi-thieu.html#advantages" class="drop-link">
+              <span data-i18n="nav.aboutAdv">Ưu điểm &amp; So sánh giải pháp</span>
+              <span class="drop-meta">10–20 DAYS • 15–30% TCO SAVINGS</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="san-pham.html" class="nav-link">
+            <span data-i18n="nav.products">Sản phẩm (48)</span>
+            <span class="nav-caret">▾</span>
+          </a>
+          <div class="nav-dropdown mega-dropdown">
+            <a href="san-pham.html?cat=pure-industrial" class="drop-link">
+              <span data-i18n="prod.filterG1">Khí tinh khiết &amp; ĐC (14)</span>
+              <span class="drop-meta">STT 01–14 • O₂, Ar, N₂, He 6.0, H₂, SF₆...</span>
+            </a>
+            <a href="san-pham.html?cat=n2-single" class="drop-link">
+              <span data-i18n="prod.filterG2">Chuẩn đơn nền N₂ (19)</span>
+              <span class="drop-meta">STT 15–33 • NO, NO₂, SO₂, CO, H₂S, Zero N₂</span>
+            </a>
+            <a href="san-pham.html?cat=ar-he-sf6" class="drop-link">
+              <span data-i18n="prod.filterG3">Nền Ar / He / SF₆ (4)</span>
+              <span class="drop-meta">STT 36–39 • H₂/Ar, Laser Mix, SO₂/SF₆ GIS</span>
+            </a>
+            <a href="san-pham.html?cat=multigas" class="drop-link">
+              <span data-i18n="prod.filterG4">Hỗn hợp 2–4 khí (11)</span>
+              <span class="drop-meta">STT 34–35, 40–48 • 3-Gas CEMS &amp; 4-Gas HSE</span>
+            </a>
+            <div class="mega-footer">
+              <a href="san-pham.html" class="drop-link" style="padding:6px 10px;">
+                <span data-i18n="nav.prodAll">Xem toàn bộ 48 mã khí &amp; CAS →</span>
+              </a>
+              <button type="button" class="cmd-trigger" data-open-cmd>
+                <span class="kbd-chip">Ctrl+K</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="giai-phap.html" class="nav-link">
+            <span data-i18n="nav.solutions">Giải pháp</span>
+            <span class="nav-caret">▾</span>
+          </a>
+          <div class="nav-dropdown">
+            <a href="giai-phap.html#lab" class="drop-link">
+              <span data-i18n="nav.sol1">Phòng thí nghiệm &amp; R&amp;D</span>
+              <span class="drop-meta">GC-MS • ICP-OES • AAS • FTIR</span>
+            </a>
+            <a href="giai-phap.html#cems" class="drop-link">
+              <span data-i18n="nav.sol2">Quan trắc &amp; Hiệu chuẩn CEMS</span>
+              <span class="drop-meta">ZERO / SPAN • RATA / CGA</span>
+            </a>
+            <a href="giai-phap.html#industry" class="drop-link">
+              <span data-i18n="nav.sol3">Nhà máy &amp; Công nghiệp nặng</span>
+              <span class="drop-meta">110–500kV GIS SF₆ • 4-GAS HSE</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="du-an.html" class="nav-link">
+            <span data-i18n="nav.projects">Dự án</span>
+            <span class="nav-caret">▾</span>
+          </a>
+          <div class="nav-dropdown">
+            <a href="du-an.html#deployments" class="drop-link">
+              <span>Triển khai thực tế đa ngành</span>
+              <span class="drop-meta">KCN • CEMS • LAB • GIS SF₆</span>
+            </a>
+            <a href="du-an.html#testimonials" class="drop-link">
+              <span data-i18n="nav.aboutReviews">Đánh giá từ kỹ sư vận hành</span>
+              <span class="drop-meta">CEMS • GC-MS LAB • HSE</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="tin-tuc.html" class="nav-link">
+            <span data-i18n="nav.news">Tin tức</span>
+            <span class="nav-caret">▾</span>
+          </a>
+          <div class="nav-dropdown">
+            <a href="tin-tuc.html#guides" class="drop-link">
+              <span data-i18n="nav.newsGuides">Kiến thức khí chuẩn &amp; Kỹ thuật</span>
+              <span class="drop-meta">CEMS ZERO/SPAN • SS316L REGULATOR</span>
+            </a>
+            <a href="tin-tuc.html#msds" class="drop-link">
+              <span>An toàn hóa chất &amp; MSDS 16 mục</span>
+              <span class="drop-meta">GHS02–GHS09 • RESIDUAL PRESSURE</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="lien-he.html" class="nav-link" data-i18n="nav.contact">Liên hệ</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cmd-trigger" data-open-cmd aria-label="CAS Quick Search">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+          <span data-i18n="nav.searchBtn">Tra mã CAS</span>
+          <span class="kbd-chip">Ctrl+K</span>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang-btn="vi">VI</button>
+          <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
+        </div>
+
+        <a href="lien-he.html" class="btn btn-gold btn-sm" data-i18n="nav.quoteBtn">
+          Nhận báo giá
+        </a>
+
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-nav-list">
+      <a href="index.html" class="mobile-nav-link" data-mobile-link><span data-i18n="nav.home">Trang chủ</span><span>→</span></a>
+      <a href="gioi-thieu.html" class="mobile-nav-link" data-mobile-link><span data-i18n="nav.about">Giới thiệu</span><span>→</span></a>
+      <a href="san-pham.html" class="mobile-nav-link" data-mobile-link><span data-i18n="nav.products">Sản phẩm (48)</span><span>→</span></a>
+      <a href="giai-phap.html" class="mobile-nav-link" data-mobile-link><span data-i18n="nav.solutions">Giải pháp</span><span>→</span></a>
+      <a href="du-an.html" class="mobile-nav-link" data-mobile-link><span data-i18n="nav.projects">Dự án</span><span>→</span></a>
+      <a href="tin-tuc.html" class="mobile-nav-link" data-mobile-link><span data-i18n="nav.news">Tin tức</span><span>→</span></a>
+      <a href="lien-he.html" class="mobile-nav-link" data-mobile-link><span data-i18n="nav.contact">Liên hệ</span><span>→</span></a>
+    </div>
+    <a href="lien-he.html" class="btn btn-gold" data-i18n="nav.quoteBtn" style="width:100%;">
+      Nhận báo giá
+    </a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Trang chủ</a><span class="bc-sep">/</span><span class="bc-current">Dự án</span></nav>
+        <div class="eyebrow" data-i18n="proj.eyebrow">NĂNG LỰC TRIỂN KHAI THỰC TẾ ĐA NGÀNH</div>
+        <h1 data-i18n="proj.h2">Dự Án Tiêu Biểu Đã Thực Hiện</h1>
+        <p data-i18n="proj.desc">Các mô hình cung ứng khí tinh khiết, khí chuẩn hiệu chuẩn và giải pháp điều áp chuyên dụng đã triển khai hiệu quả trên toàn quốc (ẩn danh khách hàng theo chính sách bảo mật).</p>
+      </div>
+    </section>
+
+    <section class="section-pad" id="deployments">
+      <div class="container">
+        <div class="projects-grid">
+          <article class="proj-card">
+            <div class="proj-img-wrap"><img src="assets/images/proj-industrial-park.jpg" alt="Tổ hợp nhà máy khu công nghiệp và khu công nghệ cao" loading="lazy" /></div>
+            <div class="proj-body"><div><span class="proj-tag" data-i18n="proj.p1Tag">KHU CÔNG NGHIỆP &amp; CÔNG NGHỆ CAO</span><h3 class="proj-title" data-i18n="proj.p1Title">Chuỗi Cung Ứng Khí Tinh Khiết UHP Cho Tổ Hợp Nhà Máy KCN &amp; Công Nghệ Cao</h3><p class="proj-desc" style="margin-top:8px;" data-i18n="proj.p1Desc">Thiết lập lịch cung ứng định kỳ khí Argon 5.0, Nitrogen 5.5, Helium 5.0–6.0 và Hydrogen 5.0 phục vụ dây chuyền kiểm tra chất lượng bán dẫn, hàn chính xác và quang phổ kim loại.</p></div><div class="proj-spec" data-i18n="proj.p1Spec">Cấu hình: Bình 40L/47L Seamless Steel &amp; Van giảm áp màng SS316L hai cấp</div></div>
+          </article>
+          <article class="proj-card">
+            <div class="proj-img-wrap"><img src="assets/images/proj-cems-network.jpg" alt="Hệ thống trạm quan trắc khí thải tự động CEMS" loading="lazy" /></div>
+            <div class="proj-body"><div><span class="proj-tag" data-i18n="proj.p2Tag">QUAN TRẮC KHÍ THẢI TỰ ĐỘNG CEMS</span><h3 class="proj-title" data-i18n="proj.p2Title">Đồng Bộ Khí Chuẩn Zero &amp; Span Cho Hệ Thống Trạm Quan Trắc CEMS Liên Tuyến</h3><p class="proj-desc" style="margin-top:8px;" data-i18n="proj.p2Desc">Cung cấp trọn bộ bình nhôm AA6061 chứa N₂ Zero Gas và các tổ hợp NO/NO₂/SO₂/CO/O₂ kèm cơ chế nhắc lịch tái nạp tự động trước 45 ngày cho mạng lưới ống khói công nghiệp.</p></div><div class="proj-spec" data-i18n="proj.p2Spec">Cấu hình: Bình nhôm 8L/10L AA6061 + Regulator Inox SS316L có cổng Purge</div></div>
+          </article>
+          <article class="proj-card">
+            <div class="proj-img-wrap"><img src="assets/images/proj-research-lab.jpg" alt="Viện nghiên cứu đo lường phân tích sắc ký và thử nghiệm khí xả" loading="lazy" /></div>
+            <div class="proj-body"><div><span class="proj-tag" data-i18n="proj.p3Tag">VIỆN NGHIÊN CỨU &amp; ĐO LƯỜNG KHÍ XẢ</span><h3 class="proj-title" data-i18n="proj.p3Title">Cung Cấp Hỗn Hợp Khí Chuẩn Đa Cấu Tử Cho Viện Đo Lường &amp; Thử Nghiệm Khí Xả</h3><p class="proj-desc" style="margin-top:8px;" data-i18n="proj.p3Desc">Pha trộn trọng lượng ISO 6142-1 các dải chuẩn Propane, CO, CO₂, NOₓ và Hydrocarbon C1–C6 có độ không đảm bảo đo ±1.0% (k=2) cho băng thử động cơ và phòng sắc ký chuẩn.</p></div><div class="proj-spec" data-i18n="proj.p3Spec">Cấu hình: Chuẩn Gravimetric ISO 6142-1 kèm COA liên kết chuẩn NIST</div></div>
+          </article>
+          <article class="proj-card">
+            <div class="proj-img-wrap"><img src="assets/images/proj-power-chemical.jpg" alt="Trạm biến áp điện lực cao thế GIS SF6 và tổ hợp hóa chất năng lượng" loading="lazy" /></div>
+            <div class="proj-body"><div><span class="proj-tag" data-i18n="proj.p4Tag">ĐIỆN LỰC CAO THẾ GIS &amp; HÓA CHẤT</span><h3 class="proj-title" data-i18n="proj.p4Title">Giải Pháp Khí SF₆ IEC 60376 &amp; Chuẩn An Toàn 4-Khí Cho Trạm Biến Áp Cao Thế &amp; Nhà Máy Hóa Chất</h3><p class="proj-desc" style="margin-top:8px;" data-i18n="proj.p4Desc">Triển khai khí cách điện SF₆ tinh khiết, bình chuẩn chẩn đoán SO₂ trên nền SF₆ cho trạm GIS 220kV/500kV kết hợp bình chuẩn 4-khí HSE phục vụ trạm Auto-Docking toàn nhà máy.</p></div><div class="proj-spec" data-i18n="proj.p4Spec">Cấu hình: SF₆ 99.999% + SO₂/SF₆ 4L Al &amp; 4-Gas HSE C10/CGA 660</div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad tech-grid-bg" id="testimonials">
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="section-head">
+          <div class="eyebrow" data-i18n="test.eyebrow">ĐÁNH GIÁ THỰC TẾ TỪ ĐỘI NGŨ KỸ THUẬT B2B</div>
+          <h2 class="section-h2" data-i18n="test.h2">Trải Nghiệm Của Khách Hàng</h2>
+          <p class="section-desc" data-i18n="test.desc">Ghi nhận từ các kỹ sư trưởng quan trắc môi trường, quản lý phòng thí nghiệm phân tích và giám sát an toàn HSE tại các tổ hợp công nghiệp.</p>
+        </div>
+        <div class="testimonials-grid">
+          <article class="test-card"><div><div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="test-quote" style="margin-top:12px;" data-i18n="test.q1">“Việc chuyển sang tổ hợp bình nhôm 3-khí NO + CO + SO₂ nền N₂ giúp đội vận hành CEMS của chúng tôi giảm số lượng bình trong shelter đi một nửa. Kết quả kiểm tra tuyến tính định kỳ ổn định trong ngưỡng ±1.5%, đặc biệt thời gian giao hàng chỉ khoảng 2 tuần giúp nhà máy không còn lo đứt quãng chuẩn Auto-Cal.”</p></div><div class="test-author"><div class="test-role" data-i18n="test.a1Role">Kỹ Sư Trưởng Hệ Thống Quan Trắc CEMS</div><div class="test-sector" data-i18n="test.a1Sector">Khối Nhà Máy Xi Măng &amp; Nhiệt Điện Công Nghiệp</div></div></article>
+          <article class="test-card"><div><div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="test-quote" style="margin-top:12px;" data-i18n="test.q2">“Độ sạch của khí mang Helium 6.0 và Nitrogen 5.5 thể hiện rất rõ trên đường nền sắc ký khối phổ GC-MS: nhiễu nền thấp, không xuất hiện peak ẩm hay hydrocarbon lạ. Hồ sơ COA ghi đầy đủ độ không đảm bảo đo (k=2) đáp ứng trọn vẹn đợt đánh giá giám sát ISO/IEC 17025 của phòng thí nghiệm.”</p></div><div class="test-author"><div class="test-role" data-i18n="test.a2Role">Trưởng Phòng Thí Nghiệm Phân Tích &amp; QA/QC</div><div class="test-sector" data-i18n="test.a2Sector">Trung Tâm Kiểm Nghiệm Độc Lập &amp; Nghiên Cứu Vật Liệu</div></div></article>
+          <article class="test-card"><div><div class="test-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="test-quote" style="margin-top:12px;" data-i18n="test.q3">“Đội ngũ kỹ thuật tư vấn rất chuẩn xác về tương thích vật liệu: toàn bộ các bình H₂S, NH₃ và 4-khí HSE đều được cấu hình van giảm áp Inox SS316L đúng chuẩn ren C10 và CGA 660, khắc phục hoàn toàn tình trạng kẹt van và sai lệch nồng độ do ăn mòn van đồng trước đây.”</p></div><div class="test-author"><div class="test-role" data-i18n="test.a3Role">Giám Sát Thiết Bị Đo Lường &amp; An Toàn HSE</div><div class="test-sector" data-i18n="test.a3Sector">Tổ Hợp Xử Lý Khí, Hóa Dầu &amp; Kho Cảng Năng Lượng</div></div></article>
+        </div>
+      </div>
+    </section>
+
+    
+  <section class="section-pad" style="border-bottom:none;">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-banner-copy">
+          <div class="eyebrow">HỖ TRỢ KỸ THUẬT &amp; BÁO GIÁ TRỰC TIẾP</div>
+          <h2>Cần Tư Vấn Công Thức Khí Chuẩn Hoặc Chọn Van Giảm Áp SS316L?</h2>
+          <p>Gửi danh sách mã khí, số CAS hoặc dải đo CEMS / GC-MS / HSE của bạn. Đội ngũ Altara Gas Solutions phản hồi nhanh kèm bản mẫu COA &amp; MSDS chuẩn GHS trong ngày.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="lien-he.html" class="btn btn-gold">Yêu cầu báo giá kỹ thuật →</a>
+          <a href="tel:0789843819" class="btn btn-outline">Hotline: 0789 843 819</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ========================================================================
+       SHARED FOOTER & QUICK DEMO INQUIRY
+       ======================================================================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-lockup">
+            <span class="brand-emblem-color">
+              <img src="assets/images/logo-altara-color.png" alt="Altara Gas Solutions Golden Emblem" loading="lazy" />
+            </span>
+            <span class="brand-wordmark">
+              <span class="brand-name">ALTARA <span>GAS SOLUTIONS</span></span>
+              <span class="brand-sub" data-i18n="nav.brandSub">PRECISION GAS &amp; METROLOGY</span>
+            </span>
+          </a>
+
+          <p class="footer-tagline" data-i18n="foot.tagline">
+            Đơn vị chuyên sâu cung cấp 48 danh mục khí tinh khiết UHP, khí chuẩn đơn và hỗn hợp khí chuẩn đa thành phần liên kết chuẩn quốc tế cho phòng thí nghiệm, trạm quan trắc CEMS và nhà máy công nghiệp.
+          </p>
+
+          <div class="contact-lines">
+            <div class="contact-row">
+              <span>◆</span>
+              <div>
+                <span data-i18n="foot.coverageLabel">Phạm vi cung ứng</span>:
+                <div style="color:var(--text-primary);font-weight:600;margin-top:2px;" data-i18n="foot.coverageVal">
+                  Hệ thống Cung ứng &amp; Kho Lưu trữ Hóa chất Đạt chuẩn Toàn quốc
+                </div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span>☎</span>
+              <div>Hotline / Zalo: <a href="tel:0789843819"><strong>0789 843 819</strong></a></div>
+            </div>
+            <div class="contact-row">
+              <span>✉</span>
+              <div>Email: <a href="mailto:sale@altara.com.vn"><strong>sale@altara.com.vn</strong></a></div>
+            </div>
+            <div class="contact-row">
+              <span>🌐</span>
+              <div>Website: <a href="https://altara.com.vn" target="_blank" rel="noopener noreferrer"><strong>altara.com.vn</strong></a></div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="foot.catTitle">Nhóm Danh Mục Khí (48 SKU)</h3>
+          <ul class="footer-links">
+            <li><a href="san-pham.html?cat=pure-industrial" data-i18n="prod.filterG1">Khí tinh khiết &amp; ĐC (14)</a></li>
+            <li><a href="san-pham.html?cat=n2-single" data-i18n="prod.filterG2">Chuẩn đơn nền N₂ (19)</a></li>
+            <li><a href="san-pham.html?cat=ar-he-sf6" data-i18n="prod.filterG3">Nền Ar / He / SF₆ (4)</a></li>
+            <li><a href="san-pham.html?cat=multigas" data-i18n="prod.filterG4">Hỗn hợp 2–4 khí (11)</a></li>
+            <li><button type="button" data-open-cmd data-i18n="nav.searchBtn">Tra mã CAS (Ctrl+K)</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="foot.quickTitle">Điều Hướng Nhanh</h3>
+          <ul class="footer-links">
+            <li><a href="gioi-thieu.html" data-i18n="nav.about">Giới thiệu</a></li>
+            <li><a href="san-pham.html" data-i18n="nav.products">Sản phẩm (48)</a></li>
+            <li><a href="giai-phap.html" data-i18n="nav.solutions">Giải pháp</a></li>
+            <li><a href="du-an.html" data-i18n="nav.projects">Dự án</a></li>
+            <li><a href="tin-tuc.html" data-i18n="nav.news">Tin tức</a></li>
+            <li><a href="lien-he.html" data-i18n="nav.contact">Liên hệ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-demo-card">
+          <span class="demo-mode-badge" data-i18n="foot.formBadge">CHẾ ĐỘ BẢN DEMO TƯƠNG TÁC</span>
+          <h3 style="font-size:1rem;font-weight:700;margin-bottom:4px;" data-i18n="foot.formTitle">Gửi Yêu Cầu Tư Vấn &amp; Báo Giá Nhanh</h3>
+          <p style="font-size:0.79rem;color:var(--text-muted);" data-i18n="foot.formDesc">
+            Nhập cấu hình khí cần báo giá — hệ thống Demo sẽ tổng hợp phiếu thông số kỹ thuật chuẩn để bạn kết nối ngay qua Email, Zalo hoặc Hotline.
+          </p>
+
+          <form id="footerQuickForm" class="form-stack" novalidate>
+            <div class="form-field">
+              <label for="fqName" data-i18n="foot.fName">Họ tên &amp; Đơn vị / Phòng ban</label>
+              <input type="text" id="fqName" class="form-input" data-i18n-placeholder="foot.fNamePh" placeholder="VD: Kỹ sư Minh — Phòng Thiết bị CEMS" required />
+            </div>
+            <div class="form-field">
+              <label for="fqPhone" data-i18n="foot.fPhone">Số điện thoại / Zalo liên hệ</label>
+              <input type="tel" id="fqPhone" class="form-input" data-i18n-placeholder="foot.fPhonePh" placeholder="VD: 09xx xxx xxx" required />
+            </div>
+            <div class="form-field">
+              <label for="fqGas" data-i18n="foot.fGas">Mã khí, số CAS hoặc nồng độ yêu cầu</label>
+              <input type="text" id="fqGas" class="form-input" data-i18n-placeholder="foot.fGasPh" placeholder="VD: ALT-41 (NO/CO/SO2 nền N2) bình nhôm 8L..." required />
+            </div>
+            <div class="form-error" id="fqError">Vui lòng nhập đầy đủ họ tên, số liên hệ và nhu cầu khí chuẩn.</div>
+            <button type="submit" class="btn btn-gold btn-sm" style="width:100%;" data-i18n="foot.fSubmit">
+              Tạo phiếu yêu cầu báo giá (Demo)
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="foot.copyright">© 2026 Altara Gas Solutions. Bảo lưu mọi quyền. Bản giao diện Demo kỹ thuật — Tuân thủ tiêu chuẩn an toàn thông tin &amp; hóa chất GHS.</span>
+        <span class="mono">ISO/IEC 17025 • ISO 17034 • ISO 6142-1 • NIST TRACEABLE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Contact Dock -->
+  <div class="floating-dock" aria-label="Quick Contact Dock">
+    <a href="https://zalo.me/0789843819" target="_blank" rel="noopener noreferrer" class="dock-btn dock-zalo" aria-label="Zalo 0789 843 819">
+      ZALO
+      <span class="dock-tooltip" data-i18n="dock.zalo">Chat Zalo: 0789 843 819</span>
+    </a>
+    <a href="tel:0789843819" class="dock-btn dock-call" aria-label="Call 0789 843 819">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span class="dock-tooltip" data-i18n="dock.call">Gọi kỹ thuật: 0789 843 819</span>
+    </a>
+  </div>
+
+  <!-- Global CAS Command Palette (Ctrl+K) -->
+  <div class="modal-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-labelledby="cmdModalTitle">
+    <div class="modal-dialog modal-cmd">
+      <div class="modal-header" style="padding:14px 20px;">
+        <h3 id="cmdModalTitle" style="font-size:0.95rem;font-weight:700;" data-i18n="cmd.title">Tra Cứu Nhanh 48 Mã Khí, Công Thức &amp; Số CAS</h3>
+        <button type="button" class="modal-close" data-close-modal="cmdModal" aria-label="Close">✕</button>
+      </div>
+      <div class="cmd-input-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4A84B" stroke-width="2.2">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+        <input type="search" id="cmdSearchInput" class="cmd-input" data-i18n-placeholder="cmd.placeholder" placeholder="Nhập số CAS (7782-44-7, 7446-09-5...), công thức (SF6, H2S, NO) hoặc mã ALT-..." autocomplete="off" />
+      </div>
+      <div class="cmd-chips">
+        <span style="font-size:0.74rem;color:var(--text-muted);" data-i18n="cmd.popular">Gợi ý tra cứu phổ biến:</span>
+        <button type="button" class="cmd-quick-chip" data-cmd-chip="7782-44-7">7782-44-7 O₂</button>
+        <button type="button" class="cmd-quick-chip" data-cmd-chip="7727-37-9">7727-37-9 N₂</button>
+        <button type="button" class="cmd-quick-chip" data-cmd-chip="2551-62-4">2551-62-4 SF₆</button>
+        <button type="button" class="cmd-quick-chip" data-cmd-chip="7446-09-5">7446-09-5 SO₂</button>
+        <button type="button" class="cmd-quick-chip" data-cmd-chip="7783-06-4">7783-06-4 H₂S</button>
+        <button type="button" class="cmd-quick-chip" data-cmd-chip="10102-43-9">10102-43-9 NO</button>
+        <button type="button" class="cmd-quick-chip" data-cmd-chip="ALT-48">4-Gas HSE</button>
+      </div>
+      <div class="cmd-results" id="cmdResultsList"></div>
+      <div class="modal-footer" style="padding:10px 20px;">
+        <span style="font-size:0.75rem;color:var(--text-muted);" data-i18n="cmd.hint">Nhấn ESC để đóng • Click vào kết quả để mở trang thông số chi tiết riêng</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Demo Quote Modal -->
+  <div class="modal-backdrop" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="demo-mode-badge" data-i18n="qmod.badge">CHẾ ĐỘ BẢN DEMO — INTERACTIVE RFQ CONFIGURATOR</span>
+          <h3 id="quoteModalTitle" style="font-size:1.15rem;font-weight:800;" data-i18n="qmod.title">Cấu Hình Yêu Cầu Báo Giá Kỹ Thuật (RFQ)</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="quoteModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:16px;" data-i18n="qmod.sub">
+          Bản xem trước tương tác (không lưu dữ liệu lên máy chủ ngoài): cấu hình thông số bình &amp; van giảm áp để tạo nội dung yêu cầu báo giá chuẩn xác.
+        </p>
+        <form id="demoQuoteForm" novalidate>
+          <div class="rfq-form-grid">
+            <div class="form-field full-span">
+              <label for="rfqSkuSelect" data-i18n="qmod.skuLabel">Chọn danh mục khí chuẩn / khí tinh khiết (48 SKU)</label>
+              <select id="rfqSkuSelect" class="form-select"></select>
+            </div>
+            <div class="form-field full-span">
+              <label for="rfqConcInput" data-i18n="qmod.concLabel">Nồng độ / Cấp độ tinh khiết mong muốn</label>
+              <input type="text" id="rfqConcInput" class="form-input" data-i18n-placeholder="qmod.concPh" placeholder="VD: NO 200 ppm, CO 500 ppm, SO2 200 ppm nền N2 (hoặc UHP 5.0)" required />
+            </div>
+            <div class="form-field">
+              <label for="rfqCylSelect" data-i18n="qmod.cylLabel">Dung tích &amp; Vật liệu vỏ bình</label>
+              <select id="rfqCylSelect" class="form-select">
+                <option value="8L AA6061 Passivated Aluminum">8L AA6061 Passivated Aluminum (100–150 bar)</option>
+                <option value="10L AA6061 Passivated Aluminum">10L AA6061 Passivated Aluminum (100–150 bar)</option>
+                <option value="4L AA6061 Passivated Aluminum">4L AA6061 Passivated Aluminum (100–150 bar)</option>
+                <option value="2L Portable AA6061 Aluminum (C10/CGA)">2L Portable AA6061 Aluminum (Field / HSE)</option>
+                <option value="1L Portable AA6061 Aluminum (C10)">1L Portable AA6061 Aluminum (58L Gas HSE)</option>
+                <option value="15L AA6061 Passivated Aluminum">15L AA6061 Passivated Aluminum</option>
+                <option value="40L 34CrMo4 Seamless Steel">40L 34CrMo4 Seamless Steel (150–200 bar)</option>
+                <option value="47L 34CrMo4 Seamless Steel">47L 34CrMo4 Seamless Steel (150–200 bar)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="rfqQtyInput" data-i18n="qmod.qtyLabel">Số lượng bình dự kiến</label>
+              <input type="number" id="rfqQtyInput" class="form-input" min="1" max="500" value="2" required />
+            </div>
+            <div class="form-field full-span">
+              <label for="rfqRegSelect" data-i18n="qmod.regLabel">Tùy chọn kèm Van giảm áp (Regulator)</label>
+              <select id="rfqRegSelect" class="form-select">
+                <option value="Full SS316L Dual-Stage Regulator" data-i18n="qmod.regSS">Kèm Van giảm áp 100% Inox SS316L hai cấp (Khuyến nghị cho khí ăn mòn / ppm)</option>
+                <option value="Chrome-Brass w/ SS316L Diaphragm Regulator" data-i18n="qmod.regBrass">Kèm Van giảm áp Đồng thau mạ Chrome màng SS316L (Cho khí trơ / UHP)</option>
+                <option value="SS316L 0.5 LPM Fixed/Demand-Flow Regulator" data-i18n="qmod.regFlow">Kèm Van Fixed-Flow 0.5 LPM / Demand-Flow Inox SS316L (Cho máy đo cầm tay HSE)</option>
+                <option value="Cylinder Only (Regulator on site)" data-i18n="qmod.regNone">Chỉ đặt bình khí (Đã có sẵn van giảm áp tương thích)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="rfqNameInput" data-i18n="qmod.contactName">Tên người liên hệ &amp; Bộ phận</label>
+              <input type="text" id="rfqNameInput" class="form-input" placeholder="Kỹ sư / Phòng Thiết bị / QA-QC" required />
+            </div>
+            <div class="form-field">
+              <label for="rfqPhoneInput" data-i18n="qmod.contactPhone">Số điện thoại / Zalo</label>
+              <input type="tel" id="rfqPhoneInput" class="form-input" placeholder="09xx xxx xxx" required />
+            </div>
+            <div class="form-field full-span">
+              <label for="rfqEmailInput" data-i18n="qmod.contactEmail">Email nhận báo giá &amp; COA mẫu</label>
+              <input type="email" id="rfqEmailInput" class="form-input" placeholder="engineer@company.vn" />
+            </div>
+          </div>
+          <div class="form-error" id="rfqFormError" style="margin-top:10px;">Vui lòng điền nồng độ yêu cầu, tên người liên hệ và số điện thoại/Zalo.</div>
+          <div style="margin-top:16px;">
+            <button type="submit" class="btn btn-gold" style="width:100%;" data-i18n="qmod.generateBtn">Tổng hợp phiếu cấu hình báo giá</button>
+          </div>
+        </form>
+        <div class="rfq-preview-box" id="rfqPreviewBox">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <strong style="color:var(--gold-bright);font-size:0.92rem;" data-i18n="qmod.previewTitle">Phiếu Tóm Tắt Cấu Hình Kỹ Thuật (Demo Preview)</strong>
+            <button type="button" class="btn btn-ghost btn-sm" id="rfqCopyBtn" data-i18n="qmod.copyBtn">Sao chép nội dung phiếu</button>
+          </div>
+          <pre class="rfq-summary-pre" id="rfqSummaryPre"></pre>
+          <div class="rfq-dispatch-btns">
+            <a href="mailto:sale@altara.com.vn" id="rfqMailtoLink" class="btn btn-gold btn-sm" data-i18n="qmod.sendMail">Mở Email gửi sale@altara.com.vn</a>
+            <a href="https://zalo.me/0789843819" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="qmod.sendZalo">Gửi qua Zalo 0789 843 819</a>
+            <a href="tel:0789843819" class="btn btn-ghost btn-sm" data-i18n="qmod.callNow">Gọi Hotline 0789 843 819</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/catalog-data.js"></script>
+  <script src="js/i18n-content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
