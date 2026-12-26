@@ -224,11 +224,6 @@
     if (state.activeSku && skuModal && skuModal.classList.contains('open')) {
       openSkuModal(state.activeSku.sku);
     }
-
-    var wtModal = document.getElementById('walkthroughModal');
-    if (wtModal && wtModal.classList.contains('open')) {
-      renderWalkthroughStage(state.wtIndex);
-    }
   }
 
   /* ========================================================================
@@ -279,39 +274,25 @@
 
   function buildSkuCardHtml(sku) {
     var isEn = state.lang === 'en';
-    var casChips = '';
-    for (var x = 0; x < sku.allCas.length; x++) {
-      casChips += '<span class="cas-chip">CAS ' + escapeHtml(sku.allCas[x]) + '</span>';
-    }
-    var sttStr = '#' + (sku.stt < 10 ? '0' + sku.stt : sku.stt);
+    var cat = findCategory(sku.group);
+    var groupImg = cat ? cat.image : 'assets/images/cat-pure-gas.jpg';
+    var name = isEn ? sku.nameEn : sku.nameVi;
+    var purity = isEn ? sku.purityEn : sku.purityVi;
+    var cylinders = sku.cylinders.slice(0, 3).join(' • ');
 
     return (
       '<article class="sku-card" data-group="' + escapeHtml(sku.group) + '">' +
-        '<div>' +
-          '<div class="sku-top-bar">' +
-            '<div class="sku-id-group">' +
-              '<span class="sku-badge">' + escapeHtml(sku.sku) + '</span>' +
-              '<span class="stt-badge">STT ' + escapeHtml(sttStr) + '</span>' +
-            '</div>' +
-            (sku.featured
-              ? '<span class="feat-chip">' + escapeHtml(t('prod.featuredTag')) + '</span>'
-              : '<span class="mono" style="font-size:0.68rem;color:var(--text-dim);">' + escapeHtml(sku.unNumber) + '</span>') +
+        '<a href="san-pham-chi-tiet.html?sku=' + encodeURIComponent(sku.sku) + '" class="sku-card-img">' +
+          '<img src="' + escapeHtml(groupImg) + '" alt="' + escapeHtml(name) + '" loading="lazy" />' +
+        '</a>' +
+        '<div class="sku-card-body">' +
+          '<div>' +
+            '<h3 class="sku-title"><a href="san-pham-chi-tiet.html?sku=' + encodeURIComponent(sku.sku) + '">' + escapeHtml(name) + '</a></h3>' +
+            '<div class="sku-purity-line">' + escapeHtml(sku.formula + ' · ' + purity) + '</div>' +
+            '<div class="sku-cyl-line">' + escapeHtml((isEn ? 'Cylinders: ' : 'Vỏ bình: ') + cylinders) + '</div>' +
           '</div>' +
-          '<div class="sku-formula-box" style="margin:10px 0;">' +
-            '<span class="sku-formula">' + escapeHtml(sku.formula) + '</span>' +
-            '<span class="sku-shelf">⏱ ' + sku.shelfLifeMonths + ' ' + escapeHtml(t('prod.shelfUnit')) + '</span>' +
-          '</div>' +
-          '<h3 class="sku-title"><a href="san-pham-chi-tiet.html?sku=' + encodeURIComponent(sku.sku) + '">' + escapeHtml(isEn ? sku.nameEn : sku.nameVi) + '</a></h3>' +
-          '<div class="cas-chips-row" style="margin-top:10px;">' + casChips + '</div>' +
-        '</div>' +
-        '<div>' +
-          '<div class="sku-specs-mini">' +
-            '<div class="spec-row-mini"><span>' + (isEn ? 'Spec:' : 'Dải chuẩn:') + '</span><strong>' + escapeHtml(isEn ? sku.purityEn : sku.purityVi) + '</strong></div>' +
-            '<div class="spec-row-mini"><span>' + (isEn ? 'Cylinders:' : 'Vỏ bình:') + '</span><strong>' + escapeHtml(sku.cylinders.slice(0, 3).join(' • ')) + '</strong></div>' +
-            '<div class="spec-row-mini"><span>Regulator:</span><span><span class="reg-tag ' + getRegulatorBadgeClass(sku.regulatorType) + '">' + escapeHtml(getRegulatorShortLabel(sku)) + '</span></span></div>' +
-          '</div>' +
-          '<div class="sku-actions" style="margin-top:12px;">' +
-            '<a href="san-pham-chi-tiet.html?sku=' + encodeURIComponent(sku.sku) + '" class="btn btn-outline btn-sm">' + escapeHtml(isEn ? 'View Specs' : 'Xem chi tiết') + '</a>' +
+          '<div class="sku-actions">' +
+            '<a href="san-pham-chi-tiet.html?sku=' + encodeURIComponent(sku.sku) + '" class="btn btn-outline btn-sm">' + escapeHtml(isEn ? 'View Details' : 'Xem chi tiết') + '</a>' +
             '<a href="lien-he.html?sku=' + encodeURIComponent(sku.sku) + '" class="btn btn-gold btn-sm">' + escapeHtml(t('prod.btnQuote')) + '</a>' +
           '</div>' +
         '</div>' +
@@ -331,12 +312,12 @@
       var cat = CATEGORIES[i];
       var title = isEn ? cat.nameEn : cat.nameVi;
       var desc = isEn ? cat.descEn : cat.descVi;
+      var countLabel = cat.count + (isEn ? ' products' : ' sản phẩm');
       html +=
         '<a href="san-pham.html?cat=' + encodeURIComponent(cat.id) + '" class="cat-group-card">' +
           '<div class="cat-group-img-wrap">' +
             '<img src="' + escapeHtml(cat.image) + '" alt="' + escapeHtml(title) + '" loading="lazy" />' +
-            '<span class="cat-count-badge">' + cat.count + ' SKU</span>' +
-            '<span class="cat-code-tag">' + escapeHtml(cat.code + ' • ' + cat.sttRange) + '</span>' +
+            '<span class="cat-count-badge">' + escapeHtml(countLabel) + '</span>' +
           '</div>' +
           '<div class="cat-group-body">' +
             '<div class="cat-group-title">' + escapeHtml(title) + '</div>' +
@@ -377,13 +358,13 @@
       var isActive = state.group === cat.id;
       var title = isEn ? cat.nameEn : cat.nameVi;
       var desc = isEn ? cat.descEn : cat.descVi;
+      var countLabel = cat.count + (isEn ? ' products' : ' sản phẩm');
 
       html +=
         '<button type="button" class="cat-group-card' + (isActive ? ' active' : '') + '" data-cat-card="' + escapeHtml(cat.id) + '">' +
           '<div class="cat-group-img-wrap">' +
             '<img src="' + escapeHtml(cat.image) + '" alt="' + escapeHtml(title) + '" loading="lazy" />' +
-            '<span class="cat-count-badge">' + cat.count + ' SKU</span>' +
-            '<span class="cat-code-tag">' + escapeHtml(cat.code + ' • ' + cat.sttRange) + '</span>' +
+            '<span class="cat-count-badge">' + escapeHtml(countLabel) + '</span>' +
           '</div>' +
           '<div class="cat-group-body">' +
             '<div class="cat-group-title">' + escapeHtml(title) + '</div>' +
@@ -454,7 +435,7 @@
         rows +=
           '<tr>' +
             '<td><span class="sku-badge">' + escapeHtml(it.sku) + '</span><div class="stt-badge" style="margin-top:4px;">STT #' + (it.stt < 10 ? '0' + it.stt : it.stt) + '</div></td>' +
-            '<td><a href="san-pham-chi-tiet.html?sku=' + encodeURIComponent(it.sku) + '"><strong style="color:var(--text-primary);">' + escapeHtml(isEn ? it.nameEn : it.nameVi) + '</strong></a><div class="mono" style="color:var(--cyan-accent);font-size:0.8rem;margin-top:2px;">' + escapeHtml(it.formula) + '</div></td>' +
+            '<td><a href="san-pham-chi-tiet.html?sku=' + encodeURIComponent(it.sku) + '"><strong style="color:var(--text-heading);">' + escapeHtml(isEn ? it.nameEn : it.nameVi) + '</strong></a><div class="mono" style="color:var(--cyan);font-size:0.8rem;margin-top:2px;">' + escapeHtml(it.formula) + '</div></td>' +
             '<td><div class="cas-chips-row">' + casHtml + '</div></td>' +
             '<td><div>' + escapeHtml(isEn ? it.purityEn : it.purityVi) + '</div><div class="mono" style="font-size:0.72rem;color:var(--text-muted);margin-top:2px;">' + escapeHtml(it.uncertainty) + '</div></td>' +
             '<td><div><span class="reg-tag ' + getRegulatorBadgeClass(it.regulatorType) + '">' + escapeHtml(getRegulatorShortLabel(it)) + '</span></div><div style="font-size:0.75rem;color:var(--text-muted);margin-top:4px;">' + escapeHtml(it.cylinders.slice(0, 3).join(' • ')) + ' | ' + it.shelfLifeMonths + ' ' + escapeHtml(t('prod.shelfUnit')) + '</div></td>' +
@@ -520,10 +501,10 @@
       var c = item.components[i];
       compRows +=
         '<tr>' +
-          '<td><strong>' + escapeHtml(isEn ? c.nameEn : c.nameVi) + '</strong> <span class="mono" style="color:var(--cyan-accent);">(' + escapeHtml(c.formula) + ')</span></td>' +
+          '<td><strong>' + escapeHtml(isEn ? c.nameEn : c.nameVi) + '</strong> <span class="mono" style="color:var(--cyan);">(' + escapeHtml(c.formula) + ')</span></td>' +
           '<td><span class="cas-chip">' + escapeHtml(c.cas) + '</span></td>' +
           '<td>' + escapeHtml(isEn ? c.concEn : c.concVi) + '</td>' +
-          '<td class="mono" style="color:var(--gold-bright);">' + escapeHtml(item.uncertainty) + '</td>' +
+          '<td class="mono" style="color:var(--gold-text);">' + escapeHtml(item.uncertainty) + '</td>' +
         '</tr>';
     }
 
@@ -580,17 +561,17 @@
             '<img src="' + escapeHtml(groupImg) + '" alt="' + escapeHtml(titleText) + '" />' +
             '<div class="sku-detail-photo-overlay">' +
               '<div>' +
-                '<div class="mono" style="font-size:0.74rem;color:var(--text-secondary);margin-bottom:4px;">' + escapeHtml(item.sku + ' • STT ' + sttStr) + '</div>' +
+                '<div class="mono" style="font-size:0.74rem;color:rgba(241,245,249,0.9);margin-bottom:4px;">' + escapeHtml(item.sku + ' • STT ' + sttStr) + '</div>' +
                 '<div class="sku-detail-formula-lg">' + escapeHtml(item.formula) + '</div>' +
               '</div>' +
-              '<span class="reg-tag ' + getRegulatorBadgeClass(item.regulatorType) + '">' + escapeHtml(item.unNumber) + '</span>' +
+              '<span class="sku-badge" style="background:rgba(255,255,255,0.92);color:#151B26;border:none;">' + escapeHtml(item.unNumber) + '</span>' +
             '</div>' +
           '</div>' +
           '<div class="sku-detail-meta-strip">' +
-            '<div><div class="spec-tile-label">' + (isEn ? 'Shelf-Life' : 'Hạn ổn định') + '</div><div class="mono" style="color:var(--emerald-accent);font-weight:700;">' + item.shelfLifeMonths + ' ' + escapeHtml(t('prod.shelfUnit')) + '</div></div>' +
-            '<div><div class="spec-tile-label">' + (isEn ? 'Uncertainty (k=2)' : 'Độ KĐB đo (k=2)') + '</div><div class="mono" style="color:var(--gold-bright);font-weight:700;">' + escapeHtml(item.uncertainty) + '</div></div>' +
-            '<div><div class="spec-tile-label">' + (isEn ? 'Fill Pressure' : 'Áp suất nạp') + '</div><div class="mono" style="color:var(--text-primary);font-weight:600;">' + escapeHtml(item.pressure) + '</div></div>' +
-            '<div><div class="spec-tile-label">' + (isEn ? 'Valve Standard' : 'Chuẩn van đầu bình') + '</div><div class="mono" style="color:var(--cyan-accent);font-weight:600;">' + escapeHtml(item.valve) + '</div></div>' +
+            '<div><div class="spec-tile-label">' + (isEn ? 'Shelf-Life' : 'Hạn ổn định') + '</div><div class="mono" style="color:var(--emerald);font-weight:700;">' + item.shelfLifeMonths + ' ' + escapeHtml(t('prod.shelfUnit')) + '</div></div>' +
+            '<div><div class="spec-tile-label">' + (isEn ? 'Uncertainty (k=2)' : 'Độ KĐB đo (k=2)') + '</div><div class="mono" style="color:var(--gold-text);font-weight:700;">' + escapeHtml(item.uncertainty) + '</div></div>' +
+            '<div><div class="spec-tile-label">' + (isEn ? 'Fill Pressure' : 'Áp suất nạp') + '</div><div class="mono" style="color:var(--text-heading);font-weight:600;">' + escapeHtml(item.pressure) + '</div></div>' +
+            '<div><div class="spec-tile-label">' + (isEn ? 'Valve Standard' : 'Chuẩn van đầu bình') + '</div><div class="mono" style="color:var(--cyan);font-weight:600;">' + escapeHtml(item.valve) + '</div></div>' +
           '</div>' +
         '</div>' +
 
@@ -602,7 +583,7 @@
           '</div>' +
           '<h1 style="font-size:clamp(1.5rem,2.6vw,2.15rem);font-weight:800;line-height:1.22;">' + escapeHtml(titleText) + '</h1>' +
           '<div class="cas-chips-row">' + allCasHtml + '</div>' +
-          '<p style="color:var(--text-secondary);font-size:0.95rem;line-height:1.68;">' +
+          '<p style="color:var(--text-body);font-size:0.95rem;line-height:1.68;">' +
             escapeHtml(isEn ? item.purityEn : item.purityVi) + ' • ' +
             escapeHtml(isEn ? item.balanceEn : item.balanceVi) + ' • ' +
             escapeHtml(item.method) +
@@ -611,7 +592,7 @@
           '<div class="spec-grid-2" style="margin-bottom:0;">' +
             '<div class="spec-tile"><div class="spec-tile-label">' + escapeHtml(t('sku.cylinders')) + '</div><div class="spec-tile-val mono">' + escapeHtml(item.cylinders.join(' • ')) + '</div></div>' +
             '<div class="spec-tile"><div class="spec-tile-label">' + escapeHtml(t('sku.alloy')) + '</div><div class="spec-tile-val">' + escapeHtml(item.alloy) + '</div></div>' +
-            '<div class="spec-tile" style="grid-column:1 / -1;"><div class="spec-tile-label">' + escapeHtml(t('sku.regulator')) + '</div><div class="spec-tile-val" style="color:var(--gold-bright);">' + escapeHtml(isEn ? item.regulatorEn : item.regulatorVi) + '</div></div>' +
+            '<div class="spec-tile" style="grid-column:1 / -1;"><div class="spec-tile-label">' + escapeHtml(t('sku.regulator')) + '</div><div class="spec-tile-val" style="color:var(--gold-text);">' + escapeHtml(isEn ? item.regulatorEn : item.regulatorVi) + '</div></div>' +
           '</div>' +
 
           '<div class="sku-detail-actions">' +
@@ -646,7 +627,7 @@
         '</div>' +
         '<div class="sku-detail-section" style="margin-bottom:0;">' +
           '<h2>' + escapeHtml(t('sku.safety')) + ' (' + escapeHtml(item.unNumber) + ')</h2>' +
-          '<p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.65;margin-bottom:12px;">' + escapeHtml(isEn ? item.hazardEn : item.hazardVi) + '</p>' +
+          '<p style="color:var(--text-body);font-size:0.9rem;line-height:1.65;margin-bottom:12px;">' + escapeHtml(isEn ? item.hazardEn : item.hazardVi) + '</p>' +
           '<div class="ghs-badge-list">' + ghsHtml + '</div>' +
         '</div>' +
       '</div>' +
@@ -869,13 +850,13 @@
           '<div>' +
             '<div style="display:flex;align-items:center;gap:8px;">' +
               '<span class="sku-badge">' + escapeHtml(it.sku) + '</span>' +
-              '<strong style="font-size:0.88rem;color:var(--text-primary);">' + escapeHtml(isEn ? it.nameEn : it.nameVi) + '</strong>' +
+              '<strong style="font-size:0.88rem;color:var(--text-heading);">' + escapeHtml(isEn ? it.nameEn : it.nameVi) + '</strong>' +
             '</div>' +
             '<div class="mono" style="font-size:0.74rem;color:var(--text-muted);margin-top:3px;">' +
               escapeHtml(it.formula) + ' • CAS: ' + escapeHtml(it.allCas.join(', ')) +
             '</div>' +
           '</div>' +
-          '<span class="mono" style="font-size:0.75rem;color:var(--gold-bright);">' + (isEn ? 'Specs →' : 'Chi tiết →') + '</span>' +
+          '<span class="mono" style="font-size:0.75rem;color:var(--gold-text);font-weight:600;">' + (isEn ? 'Specs →' : 'Chi tiết →') + '</span>' +
         '</a>';
     }
     listEl.innerHTML = html;
