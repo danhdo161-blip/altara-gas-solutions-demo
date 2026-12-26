@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ALTARA GAS SOLUTIONS — MULTI-PAGE INTERACTIVE CONTROLLER
+   ALTARA KHÍ CHUẨN — MULTI-PAGE INTERACTIVE CONTROLLER
    Zero-CORS standard script (works directly via file:// & GitHub Pages)
    Pages: index, gioi-thieu, san-pham, san-pham-chi-tiet, giai-phap,
           du-an, tin-tuc, lien-he
@@ -203,7 +203,6 @@
       langBtns[k].classList.toggle('active', langBtns[k].getAttribute('data-lang-btn') === state.lang);
     }
 
-    updateHeroSlideCaption();
     renderFeaturedCategoryLinks();
     renderFeaturedSkuHighlights();
     renderCategoryCards();
@@ -233,20 +232,17 @@
     var slides = document.querySelectorAll('[data-hero-slide]');
     if (!slides.length) return;
     state.heroSlide = idx % slides.length;
+    var copySlides = document.querySelectorAll('[data-hero-copy]');
     var dots = document.querySelectorAll('[data-slide-btn]');
     for (var i = 0; i < slides.length; i++) {
       slides[i].classList.toggle('active', i === state.heroSlide);
     }
+    for (var c = 0; c < copySlides.length; c++) {
+      copySlides[c].classList.toggle('active', c === state.heroSlide);
+    }
     for (var d = 0; d < dots.length; d++) {
       dots[d].classList.toggle('active', d === state.heroSlide);
     }
-    updateHeroSlideCaption();
-  }
-
-  function updateHeroSlideCaption() {
-    var cap = document.getElementById('heroSlideCaption');
-    if (!cap) return;
-    cap.textContent = state.heroSlide === 0 ? t('hero.slide1Tag') : t('hero.slide2Tag');
   }
 
   function startHeroAutoSlide() {
@@ -278,7 +274,7 @@
     var groupImg = cat ? cat.image : 'assets/images/cat-pure-gas.jpg';
     var name = isEn ? sku.nameEn : sku.nameVi;
     var purity = isEn ? sku.purityEn : sku.purityVi;
-    var cylinders = sku.cylinders.slice(0, 3).join(' • ');
+    var cylinders = sku.cylinders.slice(0, 3).join(' | ');
 
     return (
       '<article class="sku-card" data-group="' + escapeHtml(sku.group) + '">' +
@@ -438,7 +434,7 @@
             '<td><a href="san-pham-chi-tiet.html?sku=' + encodeURIComponent(it.sku) + '"><strong style="color:var(--text-heading);">' + escapeHtml(isEn ? it.nameEn : it.nameVi) + '</strong></a><div class="mono" style="color:var(--cyan);font-size:0.8rem;margin-top:2px;">' + escapeHtml(it.formula) + '</div></td>' +
             '<td><div class="cas-chips-row">' + casHtml + '</div></td>' +
             '<td><div>' + escapeHtml(isEn ? it.purityEn : it.purityVi) + '</div><div class="mono" style="font-size:0.72rem;color:var(--text-muted);margin-top:2px;">' + escapeHtml(it.uncertainty) + '</div></td>' +
-            '<td><div><span class="reg-tag ' + getRegulatorBadgeClass(it.regulatorType) + '">' + escapeHtml(getRegulatorShortLabel(it)) + '</span></div><div style="font-size:0.75rem;color:var(--text-muted);margin-top:4px;">' + escapeHtml(it.cylinders.slice(0, 3).join(' • ')) + ' | ' + it.shelfLifeMonths + ' ' + escapeHtml(t('prod.shelfUnit')) + '</div></td>' +
+            '<td><div><span class="reg-tag ' + getRegulatorBadgeClass(it.regulatorType) + '">' + escapeHtml(getRegulatorShortLabel(it)) + '</span></div><div style="font-size:0.75rem;color:var(--text-muted);margin-top:4px;">' + escapeHtml(it.cylinders.slice(0, 3).join(' | ')) + ' | ' + it.shelfLifeMonths + ' ' + escapeHtml(t('prod.shelfUnit')) + '</div></td>' +
             '<td><div style="display:flex;gap:6px;flex-wrap:wrap;"><a href="san-pham-chi-tiet.html?sku=' + encodeURIComponent(it.sku) + '" class="btn btn-outline btn-sm">' + escapeHtml(isEn ? 'View Specs' : 'Xem chi tiết') + '</a><a href="lien-he.html?sku=' + encodeURIComponent(it.sku) + '" class="btn btn-gold btn-sm">' + escapeHtml(t('prod.btnQuote')) + '</a></div></td>' +
           '</tr>';
       }
@@ -493,7 +489,7 @@
     var isEn = state.lang === 'en';
     var titleText = isEn ? item.nameEn : item.nameVi;
     var catName = cat ? (isEn ? cat.shortEn : cat.shortVi) : '';
-    document.title = item.sku + ' — ' + titleText + ' | Altara Gas Solutions';
+    document.title = item.sku + ' — ' + titleText + ' | Altara Khí Chuẩn';
 
     // Component rows
     var compRows = '';
@@ -518,7 +514,7 @@
     var ghsHtml = '';
     for (var g = 0; g < item.ghs.length; g++) {
       var gm = GHS_META[item.ghs[g]] || { code: item.ghs[g], vi: item.ghs[g], en: item.ghs[g], tone: 'info' };
-      ghsHtml += '<span class="ghs-pill ' + gm.tone + '">◆ ' + escapeHtml(gm.code + ' — ' + (isEn ? gm.en : gm.vi)) + '</span>';
+      ghsHtml += '<span class="ghs-pill ' + gm.tone + '">' + escapeHtml(gm.code + ' — ' + (isEn ? gm.en : gm.vi)) + '</span>';
     }
 
     // Applications
@@ -561,7 +557,7 @@
             '<img src="' + escapeHtml(groupImg) + '" alt="' + escapeHtml(titleText) + '" />' +
             '<div class="sku-detail-photo-overlay">' +
               '<div>' +
-                '<div class="mono" style="font-size:0.74rem;color:rgba(241,245,249,0.9);margin-bottom:4px;">' + escapeHtml(item.sku + ' • STT ' + sttStr) + '</div>' +
+                '<div class="mono" style="font-size:0.74rem;color:rgba(241,245,249,0.9);margin-bottom:4px;">' + escapeHtml(item.sku + ' | STT ' + sttStr) + '</div>' +
                 '<div class="sku-detail-formula-lg">' + escapeHtml(item.formula) + '</div>' +
               '</div>' +
               '<span class="sku-badge" style="background:rgba(255,255,255,0.92);color:#151B26;border:none;">' + escapeHtml(item.unNumber) + '</span>' +
@@ -584,13 +580,13 @@
           '<h1 style="font-size:clamp(1.5rem,2.6vw,2.15rem);font-weight:800;line-height:1.22;">' + escapeHtml(titleText) + '</h1>' +
           '<div class="cas-chips-row">' + allCasHtml + '</div>' +
           '<p style="color:var(--text-body);font-size:0.95rem;line-height:1.68;">' +
-            escapeHtml(isEn ? item.purityEn : item.purityVi) + ' • ' +
-            escapeHtml(isEn ? item.balanceEn : item.balanceVi) + ' • ' +
+            escapeHtml(isEn ? item.purityEn : item.purityVi) + ' | ' +
+            escapeHtml(isEn ? item.balanceEn : item.balanceVi) + ' | ' +
             escapeHtml(item.method) +
           '</p>' +
 
           '<div class="spec-grid-2" style="margin-bottom:0;">' +
-            '<div class="spec-tile"><div class="spec-tile-label">' + escapeHtml(t('sku.cylinders')) + '</div><div class="spec-tile-val mono">' + escapeHtml(item.cylinders.join(' • ')) + '</div></div>' +
+            '<div class="spec-tile"><div class="spec-tile-label">' + escapeHtml(t('sku.cylinders')) + '</div><div class="spec-tile-val mono">' + escapeHtml(item.cylinders.join(' | ')) + '</div></div>' +
             '<div class="spec-tile"><div class="spec-tile-label">' + escapeHtml(t('sku.alloy')) + '</div><div class="spec-tile-val">' + escapeHtml(item.alloy) + '</div></div>' +
             '<div class="spec-tile" style="grid-column:1 / -1;"><div class="spec-tile-label">' + escapeHtml(t('sku.regulator')) + '</div><div class="spec-tile-val" style="color:var(--gold-text);">' + escapeHtml(isEn ? item.regulatorEn : item.regulatorVi) + '</div></div>' +
           '</div>' +
@@ -730,7 +726,7 @@
     var headerBlock =
       '<div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #B98A32;padding-bottom:14px;margin-bottom:16px;">' +
         '<div>' +
-          '<div style="font-size:18px;font-weight:800;letter-spacing:0.06em;color:#0F172A;">ALTARA <span style="color:#A67E2E;">GAS SOLUTIONS</span></div>' +
+          '<div style="font-size:18px;font-weight:800;letter-spacing:0.06em;color:#0F172A;">Altara Khí Chuẩn</div>' +
           '<div style="font-size:11px;color:#475569;margin-top:2px;">' + escapeHtml(t('foot.coverageVal')) + '</div>' +
           '<div style="font-size:11px;color:#334155;margin-top:2px;">Hotline / Zalo: 0789 843 819 | Email: sale@altara.com.vn | Web: altara.com.vn</div>' +
         '</div>' +
@@ -747,7 +743,7 @@
         '<h3 style="font-size:16px;text-transform:uppercase;margin-bottom:4px;">' +
           (isEn ? 'CERTIFICATE OF ANALYSIS (SAMPLE COA — ISO/IEC 17025 & NIST TRACEABLE)' : 'CHỨNG CHỈ PHÂN TÍCH CHẤT LƯỢNG MẪU (COA — LIÊN KẾT CHUẨN NIST & ISO/IEC 17025)') +
         '</h3>' +
-        '<p style="font-size:12px;color:#475569;margin-bottom:12px;">Standards Framework: ISO/IEC 17025:2017 • ISO 17034:2017 • ISO 6142-1 Gravimetric Preparation</p>' +
+        '<p style="font-size:12px;color:#475569;margin-bottom:12px;">Standards Framework: ISO/IEC 17025:2017 | ISO 17034:2017 | ISO 6142-1 Gravimetric Preparation</p>' +
         '<table class="doc-sheet-table">' +
           '<tbody>' +
             '<tr><th style="width:26%;">Certificate Ref.</th><td>' + escapeHtml(certNo) + '</td><th style="width:24%;">Cylinder Serial (Sample)</th><td>' + escapeHtml(cylSerial) + '</td></tr>' +
@@ -771,8 +767,8 @@
           '</tbody>' +
         '</table>' +
         '<div style="margin-top:16px;padding-top:10px;border-top:1px dashed #CBD5E1;display:flex;justify-content:space-between;font-size:11px;color:#475569;">' +
-          '<span>Altara Gas Solutions — Quality &amp; Metrology Division</span>' +
-          '<span>Sample Preview Document • Contact sale@altara.com.vn for Batch COA</span>' +
+          '<span>Altara Khí Chuẩn — Quality &amp; Metrology Division</span>' +
+          '<span>Sample Preview Document | Contact sale@altara.com.vn for Batch COA</span>' +
         '</div>';
     } else {
       innerContent =
@@ -783,7 +779,7 @@
         '<p style="font-size:12px;color:#475569;margin-bottom:12px;">Product: <strong>' + escapeHtml(isEn ? item.nameEn : item.nameVi) + ' (' + escapeHtml(item.formula) + ')</strong> | UN No.: <strong>' + escapeHtml(item.unNumber) + '</strong></p>' +
         '<table class="doc-sheet-table">' +
           '<tbody>' +
-            '<tr><th style="width:32%;">Sec 01. Identification</th><td>' + escapeHtml((isEn ? item.nameEn : item.nameVi) + ' — SKU ' + item.sku + ' | Altara Gas Solutions (Emergency/Tech Hotline: 0789 843 819, sale@altara.com.vn)') + '</td></tr>' +
+            '<tr><th style="width:32%;">Sec 01. Identification</th><td>' + escapeHtml((isEn ? item.nameEn : item.nameVi) + ' — SKU ' + item.sku + ' | Altara Khí Chuẩn (Emergency/Tech Hotline: 0789 843 819, sale@altara.com.vn)') + '</td></tr>' +
             '<tr><th>Sec 02. Hazard Identification</th><td>GHS Classification: <strong>' + escapeHtml(ghsText) + '</strong>. ' + escapeHtml(isEn ? item.hazardEn : item.hazardVi) + '</td></tr>' +
             '<tr><th>Sec 03. Composition &amp; CAS</th><td>CAS Registry Numbers: <strong>' + escapeHtml(item.allCas.join(', ')) + '</strong> | Specification: ' + escapeHtml(isEn ? item.purityEn : item.purityVi) + '</td></tr>' +
             '<tr><th>Sec 04. First-Aid Measures</th><td>Inhalation: Move victim to fresh air immediately; administer oxygen/artificial respiration if breathing is difficult and seek urgent medical care. Eye/Skin contact with cold/corrosive jet: flush with water 15 min.</td></tr>' +
@@ -795,10 +791,10 @@
             '<tr><th>Sec 10. Stability &amp; Reactivity</th><td>Stable for ' + item.shelfLifeMonths + ' months under recommended storage. Regulator compatibility: <strong>' + escapeHtml(isEn ? item.regulatorEn : item.regulatorVi) + '</strong>.</td></tr>' +
             '<tr><th>Sec 11. Toxicological Info</th><td>Refer to component occupational exposure limits (TWA/STEL). High concentrations displace oxygen or exert component-specific acute toxicity.</td></tr>' +
             '<tr><th>Sec 12. Ecological Info</th><td>Prevent uncontrolled venting; capture SF₆ or toxic corrosive exhaust streams through approved scrubbers/recovery bags.</td></tr>' +
-            '<tr><th>Sec 13. Disposal Considerations</th><td>Do not puncture or scrap pressurized cylinders. Return cylinders with 3–5 bar residual pressure to Altara Gas Solutions for certified inspection/refill.</td></tr>' +
+            '<tr><th>Sec 13. Disposal Considerations</th><td>Do not puncture or scrap pressurized cylinders. Return cylinders with 3–5 bar residual pressure to Altara Khí Chuẩn for certified inspection/refill.</td></tr>' +
             '<tr><th>Sec 14. Transport Information</th><td>UN Number: <strong>' + escapeHtml(item.unNumber) + '</strong> | ADR / IMDG / IATA Class 2 Compressed/Liquefied Gas with valve protection cap installed.</td></tr>' +
             '<tr><th>Sec 15. Regulatory Information</th><td>Compliant with Globally Harmonized System of Classification and Labelling of Chemicals (GHS) 16-Section SDS standard.</td></tr>' +
-            '<tr><th>Sec 16. Other Information</th><td>Prepared by Altara Gas Solutions Technical Compliance Desk • Web: altara.com.vn • Email: sale@altara.com.vn • Hotline: 0789 843 819.</td></tr>' +
+            '<tr><th>Sec 16. Other Information</th><td>Prepared by Altara Khí Chuẩn Technical Compliance Desk | Web: altara.com.vn | Email: sale@altara.com.vn | Hotline: 0789 843 819.</td></tr>' +
           '</tbody>' +
         '</table>';
     }
@@ -807,7 +803,7 @@
 
     return (
       '<!DOCTYPE html><html lang="' + state.lang + '"><head><meta charset="UTF-8">' +
-      '<title>Altara Gas Solutions - ' + docType.toUpperCase() + ' - ' + escapeHtml(item.sku) + '</title>' +
+      '<title>Altara Khí Chuẩn - ' + docType.toUpperCase() + ' - ' + escapeHtml(item.sku) + '</title>' +
       '<style>body{font-family:Segoe UI,Arial,sans-serif;color:#111827;padding:28px;max-width:920px;margin:0 auto;line-height:1.5;}' +
       'table{width:100%;border-collapse:collapse;margin:10px 0;}th,td{border:1px solid #CBD5E1;padding:7px 10px;text-align:left;font-size:12.5px;}' +
       'th{background:#F1F5F9;color:#0F172A;}@media print{body{padding:0;}}</style></head><body>' +
@@ -819,7 +815,7 @@
   function openDocumentPreview(skuCode, docType) {
     var item = findSku(skuCode);
     if (!item || !document.getElementById('docPreviewModal')) return;
-    document.getElementById('docModalTag').textContent = docType === 'coa' ? 'ISO/IEC 17025 • NIST SAMPLE COA' : '16-SECTION GHS SAMPLE MSDS';
+    document.getElementById('docModalTag').textContent = docType === 'coa' ? 'ISO/IEC 17025 | NIST SAMPLE COA' : '16-SECTION GHS SAMPLE MSDS';
     document.getElementById('docModalTitle').textContent = (docType === 'coa' ? 'COA — ' : 'MSDS — ') + item.sku + ' | ' + (state.lang === 'en' ? item.nameEn : item.nameVi);
     document.getElementById('docModalBody').innerHTML = buildDocumentHtml(item, docType, false);
     state.activeDocHtml = buildDocumentHtml(item, docType, true);
@@ -853,7 +849,7 @@
               '<strong style="font-size:0.88rem;color:var(--text-heading);">' + escapeHtml(isEn ? it.nameEn : it.nameVi) + '</strong>' +
             '</div>' +
             '<div class="mono" style="font-size:0.74rem;color:var(--text-muted);margin-top:3px;">' +
-              escapeHtml(it.formula) + ' • CAS: ' + escapeHtml(it.allCas.join(', ')) +
+              escapeHtml(it.formula) + ' | CAS: ' + escapeHtml(it.allCas.join(', ')) +
             '</div>' +
           '</div>' +
           '<span class="mono" style="font-size:0.75rem;color:var(--gold-text);font-weight:600;">' + (isEn ? 'Specs →' : 'Chi tiết →') + '</span>' +
@@ -937,7 +933,7 @@
     if (errBox) errBox.style.display = 'none';
 
     var summaryLines = [
-      '=== ALTARA GAS SOLUTIONS | TECHNICAL RFQ (DEMO PREVIEW) ===',
+      '=== ALTARA KHÍ CHUẨN | TECHNICAL RFQ (DEMO PREVIEW) ===',
       'SKU / Formula : ' + item.sku + ' (STT #' + item.stt + ') — ' + item.formula,
       'Designation   : ' + (state.lang === 'en' ? item.nameEn : item.nameVi),
       'CAS Registry  : ' + item.allCas.join(', '),
@@ -952,7 +948,7 @@
     if (preEl) preEl.textContent = summaryLines;
     if (boxEl) boxEl.classList.add('visible');
     if (mailLink) {
-      var subject = '[RFQ - Altara Gas Solutions] ' + item.sku + ' (' + item.formula + ') - ' + name;
+      var subject = '[RFQ - Altara Khí Chuẩn] ' + item.sku + ' (' + item.formula + ') - ' + name;
       mailLink.setAttribute('href', 'mailto:sale@altara.com.vn?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(summaryLines));
     }
   }

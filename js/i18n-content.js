@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ALTARA GAS SOLUTIONS — BILINGUAL (VI / EN) CONTENT & TECHNICAL ARTICLES
+   ALTARA KHÍ CHUẨN — BILINGUAL (VI / EN) CONTENT & TECHNICAL ARTICLES
    Zero-CORS standard browser script (file:// & GitHub Pages compatible)
    ========================================================================== */
 (function (global) {
@@ -8,8 +8,8 @@
   var I18N = {
     vi: {
       /* Meta & Top Navigation */
-      'meta.title': 'Altara Gas Solutions | Giải Pháp Khí Chuẩn & Khí Công Nghiệp Đạt Chuẩn Quốc Tế',
-      'nav.brandSub': 'PRECISION GAS & METROLOGY',
+      'meta.title': 'Altara Khí Chuẩn | Giải Pháp Khí Chuẩn & Khí Công Nghiệp Đạt Chuẩn Quốc Tế',
+      'nav.brandSub': 'ALTARA KHÍ CHUẨN',
       'nav.home': 'Trang chủ',
       'nav.about': 'Giới thiệu',
       'nav.aboutProcess': 'Quy trình kiểm định & nạp khí ISO',
@@ -34,25 +34,25 @@
       'nav.quoteBtn': 'Nhận báo giá',
 
       /* Hero Section (#home) */
-      'hero.eyebrow': 'ISO/IEC 17025 • ISO 17034 • NIST-TRACEABLE METROLOGY',
-      'hero.h1': 'Giải Pháp Khí Chuẩn & Khí Công Nghiệp Đạt Chuẩn Quốc Tế',
-      'hero.subtitle': 'Cung ứng toàn diện 48 danh mục khí tinh khiết UHP 5.0–6.0, khí chuẩn đơn và hỗn hợp đa thành phần pha trộn trọng lượng ISO 6142-1 trong vỏ bình nhôm thụ động hóa AA6061 — tối ưu tiến độ 10–20 ngày cho trạm CEMS, phòng Lab sắc ký và an toàn công nghiệp HSE.',
-      'hero.check1': 'Độ không đảm bảo đo ±1% – ±2% (k=2), chứng chỉ COA liên kết chuẩn quốc gia NIST',
-      'hero.check2': 'Vỏ bình hợp kim nhôm AA6061 thụ động hóa nội bề mặt giữ ổn định khí hoạt tính 12–24 tháng',
-      'hero.check3': 'Rút ngắn thời gian cung ứng còn 10–20 ngày & tối ưu 15–30% chi phí so với nhập khẩu đơn lẻ',
-      'hero.ctaCatalog': 'Khám phá 48 mã khí chuẩn',
-      'hero.ctaQuote': 'Cấu hình yêu cầu báo giá',
-      'hero.slide1Tag': 'SLIDE 01 / HỆ BÌNH NHÔM CHUẨN AA6061 & VAN GIẢM ÁP SS316L',
-      'hero.slide2Tag': 'SLIDE 02 / PHÒNG PHÂN TÍCH SẮC KÝ GC-MS & PHÂN PHỐI KHÍ UHP',
+      'hero.eyebrow': 'ISO/IEC 17025 / ISO 17034 / NIST',
+      'hero.h1': 'Giải Pháp Khí Chuẩn & Khí Công Nghiệp',
+      'hero.subtitle': 'Pha trộn chính xác theo thiết bị, đủ hồ sơ COA & MSDS, giao hàng 10–20 ngày.',
+      'hero.ctaCatalog': 'Xem sản phẩm',
+      'hero.ctaQuote': 'Nhận báo giá',
+      'hero.s2Eyebrow': 'PHA TRỘN ISO 6142-1 / BÌNH NHÔM 1L–15L',
+      'hero.s2Title': 'Khí Hỗn Hợp Chuyên Dụng Cho Trạm CEMS & Phòng Lab',
+      'hero.s2Sub': 'Đáp ứng linh hoạt nồng độ ppm – %, tối ưu 15–30% chi phí so với nhập khẩu.',
+      'hero.s2Cta1': 'Xem giải pháp',
+      'hero.s2Cta2': 'Nhận báo giá',
 
       /* Hero Live Telemetry Matrix */
       'matrix.badge': 'LIVE GAS MATRIX TELEMETRY',
       'matrix.title': 'Truy Xuất Nhanh Cấu Hình Khí Chuẩn',
       'matrix.sub': 'Chọn ứng dụng để lọc tức thì danh mục & thông số CAS:',
       'matrix.m1Title': 'Trạm Quan Trắc Khí Thải CEMS',
-      'matrix.m1Spec': 'NO • NO₂ • SO₂ • CO • O₂ / N₂ | ±1.5% (k=2)',
+      'matrix.m1Spec': 'NO | NO₂ | SO₂ | CO | O₂ / N₂ | ±1.5% (k=2)',
       'matrix.m2Title': 'Khí Mang Sắc Ký GC-MS / ICP',
-      'matrix.m2Spec': 'He 6.0 • Ar 5.0 • N₂ 5.5 • H₂ 5.0 | UHP Grade',
+      'matrix.m2Spec': 'He 6.0 | Ar 5.0 | N₂ 5.5 | H₂ 5.0 | UHP Grade',
       'matrix.m3Title': 'An Toàn HSE Máy Đo 4-Khí',
       'matrix.m3Spec': 'CH₄ (50% LEL) + O₂ (18%) + CO + H₂S / N₂',
       'matrix.m4Title': 'Trạm Biến Áp Cao Thế GIS SF₆',
@@ -80,10 +80,10 @@
       'prod.h2': 'Sản Phẩm Khí Nổi Bật',
       'prod.desc': 'Chọn nhóm sản phẩm hoặc nhập tên khí, công thức hóa học, mã SKU (ALT-01..ALT-48) hay số CAS (ví dụ: 7446-09-5, 7783-06-4, 10102-43-9) để tra cứu thông số kỹ thuật, chọn van giảm áp và tải bản mẫu COA / MSDS.',
       'prod.filterAll': 'Tất cả (48)',
-      'prod.filterG1': 'Khí tinh khiết & ĐC (14)',
-      'prod.filterG2': 'Chuẩn đơn nền N₂ (19)',
-      'prod.filterG3': 'Nền Ar / He / SF₆ (4)',
-      'prod.filterG4': 'Hỗn hợp 2–4 khí (11)',
+      'prod.filterG1': 'Khí Đơn & Khí Công Nghiệp (14)',
+      'prod.filterG2': 'Khí Chuẩn Nền Nitơ (19)',
+      'prod.filterG3': 'Khí Chuẩn Nền Ar, He & SF₆ (4)',
+      'prod.filterG4': 'Khí Chuẩn Hỗn Hợp (11)',
       'prod.searchPlaceholder': 'Tìm theo tên khí, công thức (NO, SO2, SF6, CH4), SKU hoặc mã CAS (7727-37-9)...',
       'prod.viewGrid': 'Dạng thẻ',
       'prod.viewTable': 'Bảng kỹ thuật',
@@ -110,10 +110,10 @@
       'cyl.title': 'Hệ Vỏ Bình Nhôm Thụ Động Hóa AA6061 & Bình Thép Đúc Chịu Áp Cao',
       'cyl.desc': 'Lựa chọn đúng vật liệu vỏ bình quyết định trực tiếp đến độ ổn định nồng độ ppm của các khí hoạt tính (NO, NO₂, SO₂, H₂S, NH₃, CO) trong suốt vòng đời 12–24 tháng.',
       'cyl.alTitle': 'Hợp Kim Nhôm AA6061-T6 Thụ Động Hóa Nội Bề Mặt',
-      'cyl.alSpec': 'Dung tích: 1L • 2L • 4L • 5L • 8L • 10L • 15L | Áp suất nạp: 100 – 150 bar',
+      'cyl.alSpec': 'Dung tích: 1L | 2L | 4L | 5L | 8L | 10L | 15L | Áp suất nạp: 100 – 150 bar',
       'cyl.alDesc': 'Bề mặt trong được đánh bóng và xử lý thụ động hóa đặc biệt, ngăn hiện tượng hấp phụ thành bình đối với khí chuẩn ppm và loại bỏ phản ứng tạo sắt/niken carbonyl đối với khí CO. Hỗ trợ thu hồi kiểm định & tái nạp vỏ bình tiết kiệm chi phí.',
       'cyl.stTitle': 'Thép Hợp Kim Đúc Liền Khối 34CrMo4 (Seamless Steel)',
-      'cyl.stSpec': 'Dung tích: 10L • 40L • 47L | Áp suất nạp: 150 – 200 bar',
+      'cyl.stSpec': 'Dung tích: 10L | 40L | 47L | Áp suất nạp: 150 – 200 bar',
       'cyl.stDesc': 'Chuyên dụng cho khí tinh khiết lưu lượng lớn UHP 5.0–6.0 (N₂, Ar, He, O₂, H₂), khí cách điện trạm cao thế SF₆ và hệ thống giàn góp trung tâm (Manifold) phòng thí nghiệm hoặc nhà máy.',
 
       /* Section 3: Process (#process) */
@@ -178,7 +178,7 @@
 
       'cmp.title': 'Bảng Đối Chiếu Giải Pháp Cung Ứng Khí Chuẩn',
       'cmp.colCriteria': 'Tiêu chí kỹ thuật & Vận hành',
-      'cmp.colAltara': 'Altara Gas Solutions',
+      'cmp.colAltara': 'Altara Khí Chuẩn',
       'cmp.colImport': 'Khí chuẩn nhập khẩu truyền thống',
       'cmp.r1C': 'Thời gian giao hàng tiêu chuẩn',
       'cmp.r1A': '10 – 20 ngày làm việc trên toàn quốc',
@@ -193,7 +193,7 @@
       'cmp.r4A': 'Linh hoạt từ mức ppm đến % trên nền N₂, Ar, He, Air, SF₆ theo yêu cầu',
       'cmp.r4I': 'Phụ thuộc mã có sẵn hoặc áp phí MOQ cao cho công thức riêng',
       'cmp.r5C': 'Liên kết chuẩn đo lường & Hỗ trợ kỹ thuật hiện trường',
-      'cmp.r5A': 'ISO/IEC 17025 • ISO 17034 • COA NIST, tư vấn trực tiếp van CGA/DIN & SS316L',
+      'cmp.r5A': 'ISO/IEC 17025 | ISO 17034 | COA NIST, tư vấn trực tiếp van CGA/DIN & SS316L',
       'cmp.r5I': 'Đạt chuẩn quốc tế nhưng phản hồi hỗ trợ kỹ thuật & đổi trả chậm',
 
       /* Section 6: Testimonials (#testimonials) */
@@ -213,7 +213,7 @@
       /* Section 7: Projects (#projects) */
       'proj.eyebrow': 'NĂNG LỰC TRIỂN KHAI THỰC TẾ ĐA NGÀNH',
       'proj.h2': 'Dự Án Tiêu Biểu Đã Thực Hiện',
-      'proj.desc': 'Các mô hình cung ứng khí tinh khiết, khí chuẩn hiệu chuẩn và giải pháp điều áp chuyên dụng đã triển khai hiệu quả trên toàn quốc.',
+      'proj.desc': 'Các mô hình cung ứng khí đơn, khí công nghiệp, khí chuẩn hiệu chuẩn và giải pháp điều áp chuyên dụng đã triển khai hiệu quả trên toàn quốc.',
       'proj.p1Tag': 'KHU CÔNG NGHIỆP & CÔNG NGHỆ CAO',
       'proj.p1Title': 'Chuỗi Cung Ứng Khí Tinh Khiết UHP Cho Tổ Hợp Nhà Máy KCN & Công Nghệ Cao',
       'proj.p1Desc': 'Thiết lập lịch cung ứng định kỳ khí Argon 5.0, Nitrogen 5.5, Helium 5.0–6.0 và Hydrogen 5.0 phục vụ dây chuyền kiểm tra chất lượng bán dẫn, hàn chính xác và quang phổ kim loại.',
@@ -239,13 +239,13 @@
       'ins.h2': 'Kiến Thức Khí Chuẩn & An Toàn MSDS',
       'ins.desc': 'Tài liệu hướng dẫn thực hành tốt dành cho kỹ sư vận hành trạm CEMS, kiểm định viên phòng Lab sắc ký và cán bộ an toàn HSE.',
       'ins.readBtn': 'Đọc tài liệu chi tiết',
-      'ins.a1Tag': 'HƯỚNG DẪN CEMS • 6 PHÚT ĐỌC',
+      'ins.a1Tag': 'HƯỚNG DẪN CEMS | 6 PHÚT ĐỌC',
       'ins.a1Title': 'Quy Trình Hiệu Chuẩn Zero / Span Trạm CEMS & Kỹ Thuật Xả Purge Chống Ẩm Đường Ống',
       'ins.a1Excerpt': 'Cách chọn dải nồng độ 80% Full-Scale, quy trình đuổi khí không khí chết trong đầu van giảm áp để ngăn NO bị oxy hóa thành NO₂ và bảo vệ buồng đo quang học.',
-      'ins.a2Tag': 'VẬT LIỆU VAN ĐIỀU ÁP • 5 PHÚT ĐỌC',
+      'ins.a2Tag': 'VẬT LIỆU VAN ĐIỀU ÁP | 5 PHÚT ĐỌC',
       'ins.a2Title': 'Cách Chọn Van Giảm Áp Inox SS316L vs Đồng Thau C36000 Theo Từng Nhóm Khí Hoạt Tính',
       'ins.a2Excerpt': 'Vì sao dùng van Đồng thau cho khí H₂S, SO₂, NO, NH₃ gây sai số hấp phụ tới 30% ở dải ppm và nguyên tắc phân biệt màng ngăn Inox SS316L với màng cao su Neoprene.',
-      'ins.a3Tag': 'AN TOÀN GHS & BẢO QUẢN • 5 PHÚT ĐỌC',
+      'ins.a3Tag': 'AN TOÀN GHS & BẢO QUẢN | 5 PHÚT ĐỌC',
       'ins.a3Title': 'Quy Tắc Duy Trì Áp Suất Dư 3–5 Bar Bình Nhôm AA6061 & Cách Đọc Nhanh MSDS 16 Mục',
       'ins.a3Excerpt': 'Hướng dẫn neo giữ bình khí nén, ngưỡng nhiệt độ điểm sương đối với hỗn hợp Hydrocarbon nặng và ý nghĩa các mã cảnh báo nguy hại GHS02–GHS09.',
 
@@ -255,7 +255,7 @@
       'faq.desc': 'Tổng hợp các thông tin quan trọng nhất về hạn ổn định nồng độ, tái nạp vỏ bình nhôm, độ không đảm bảo đo và tiêu chuẩn đầu van.',
 
       /* Section 10: Footer & Quick Inquiry (#contact) */
-      'foot.tagline': 'Đơn vị chuyên sâu cung cấp 48 danh mục khí tinh khiết UHP, khí chuẩn đơn và hỗn hợp khí chuẩn đa thành phần liên kết chuẩn quốc tế cho phòng thí nghiệm, trạm quan trắc CEMS và nhà máy công nghiệp.',
+      'foot.tagline': 'Đơn vị chuyên sâu cung cấp 48 danh mục khí đơn, khí công nghiệp, khí chuẩn và hỗn hợp khí chuẩn đa thành phần liên kết chuẩn quốc tế cho phòng thí nghiệm, trạm quan trắc CEMS và nhà máy công nghiệp.',
       'foot.coverageLabel': 'Phạm vi cung ứng',
       'foot.coverageVal': 'Hệ thống Cung ứng & Kho Lưu trữ Hóa chất Đạt chuẩn Toàn quốc',
       'foot.catTitle': 'Nhóm Danh Mục Khí (48 SKU)',
@@ -270,7 +270,7 @@
       'foot.fPhonePh': 'VD: 09xx xxx xxx',
       'foot.fGasPh': 'VD: ALT-41 (NO/CO/SO2 nền N2) bình nhôm 8L...',
       'foot.fSubmit': 'Tạo phiếu yêu cầu báo giá (Demo)',
-      'foot.copyright': '© 2026 Altara Gas Solutions. Bảo lưu mọi quyền. Bản giao diện Demo kỹ thuật — Tuân thủ tiêu chuẩn an toàn thông tin & hóa chất GHS.',
+      'foot.copyright': '© 2026 Altara Khí Chuẩn. Bảo lưu mọi quyền. Bản giao diện Demo kỹ thuật — Tuân thủ tiêu chuẩn an toàn thông tin & hóa chất GHS.',
 
       /* Floating Dock */
       'dock.call': 'Gọi kỹ thuật: 0789 843 819',
@@ -303,13 +303,13 @@
       'cmd.title': 'Tra Cứu Nhanh 48 Mã Khí, Công Thức & Số CAS',
       'cmd.placeholder': 'Nhập số CAS (7782-44-7, 7446-09-5...), công thức (SF6, H2S, NO) hoặc mã ALT-...',
       'cmd.popular': 'Gợi ý tra cứu phổ biến:',
-      'cmd.hint': 'Nhấn ESC để đóng • Click vào kết quả để mở bảng thông số kỹ thuật, COA & MSDS',
+      'cmd.hint': 'Nhấn ESC để đóng | Click vào kết quả để mở bảng thông số kỹ thuật, COA & MSDS',
 
       /* Demo Quote Modal */
       'qmod.badge': 'CHẾ ĐỘ BẢN DEMO — INTERACTIVE RFQ CONFIGURATOR',
       'qmod.title': 'Cấu Hình Yêu Cầu Báo Giá Kỹ Thuật (RFQ)',
       'qmod.sub': 'Bản xem trước tương tác (không lưu dữ liệu lên máy chủ ngoài): cấu hình thông số bình & van giảm áp để tạo nội dung yêu cầu báo giá chuẩn xác.',
-      'qmod.skuLabel': 'Chọn danh mục khí chuẩn / khí tinh khiết (48 SKU)',
+      'qmod.skuLabel': 'Chọn danh mục khí chuẩn / khí công nghiệp (48 SKU)',
       'qmod.concLabel': 'Nồng độ / Cấp độ tinh khiết mong muốn',
       'qmod.concPh': 'VD: NO 200 ppm, CO 500 ppm, SO2 200 ppm nền N2 (hoặc UHP 5.0)',
       'qmod.cylLabel': 'Dung tích & Vật liệu vỏ bình',
@@ -333,8 +333,8 @@
 
     en: {
       /* Meta & Top Navigation */
-      'meta.title': 'Altara Gas Solutions | International-Standard Calibration & Industrial Gases',
-      'nav.brandSub': 'PRECISION GAS & METROLOGY',
+      'meta.title': 'Altara Khí Chuẩn | International-Standard Calibration & Industrial Gases',
+      'nav.brandSub': 'ALTARA KHÍ CHUẨN',
       'nav.home': 'Home',
       'nav.about': 'About',
       'nav.aboutProcess': 'ISO Gravimetric Blending & Verification',
@@ -359,25 +359,25 @@
       'nav.quoteBtn': 'Request Quote',
 
       /* Hero Section (#home) */
-      'hero.eyebrow': 'ISO/IEC 17025 • ISO 17034 • NIST-TRACEABLE METROLOGY',
-      'hero.h1': 'International-Standard Calibration & Specialty Industrial Gas Solutions',
-      'hero.subtitle': 'Complete 48-SKU portfolio spanning UHP 5.0–6.0 pure gases, single-component standards, and ISO 6142-1 gravimetric multi-gas mixtures in passivated AA6061 aluminum cylinders — engineered with 10–20 day nationwide delivery for CEMS, chromatography labs, and HSE safety.',
-      'hero.check1': '±1% – ±2% expanded analytical uncertainty (k=2) with NIST-traceable COA',
-      'hero.check2': 'Passivated AA6061-T6 aluminum cylinders ensuring 12–24 month reactive-gas stability',
-      'hero.check3': '10–20 day nationwide lead time & 15–30% cost savings vs. traditional overseas imports',
-      'hero.ctaCatalog': 'Explore All 48 Gas SKUs',
-      'hero.ctaQuote': 'Configure Technical RFQ',
-      'hero.slide1Tag': 'SLIDE 01 / AA6061 PASSIVATED CYLINDERS & SS316L REGULATORS',
-      'hero.slide2Tag': 'SLIDE 02 / GC-MS ANALYTICAL LAB & UHP DISTRIBUTION PANELS',
+      'hero.eyebrow': 'ISO/IEC 17025 / ISO 17034 / NIST',
+      'hero.h1': 'Calibration & Industrial Gas Solutions',
+      'hero.subtitle': 'Instrument-matched blending with full COA & MSDS documentation, delivered in 10–20 days.',
+      'hero.ctaCatalog': 'View Products',
+      'hero.ctaQuote': 'Request Quote',
+      'hero.s2Eyebrow': 'ISO 6142-1 BLENDING / 1L–15L ALUMINUM CYLINDERS',
+      'hero.s2Title': 'Specialized Gas Mixtures for CEMS & Analytical Labs',
+      'hero.s2Sub': 'Flexible ppm – % concentrations, optimizing 15–30% TCO vs. traditional imports.',
+      'hero.s2Cta1': 'View Solutions',
+      'hero.s2Cta2': 'Request Quote',
 
       /* Hero Live Telemetry Matrix */
       'matrix.badge': 'LIVE GAS MATRIX TELEMETRY',
       'matrix.title': 'Quick Application Matrix Selector',
       'matrix.sub': 'Select an application to filter matching SKUs & CAS specs:',
       'matrix.m1Title': 'CEMS Stack Emission Calibration',
-      'matrix.m1Spec': 'NO • NO₂ • SO₂ • CO • O₂ / N₂ | ±1.5% (k=2)',
+      'matrix.m1Spec': 'NO | NO₂ | SO₂ | CO | O₂ / N₂ | ±1.5% (k=2)',
       'matrix.m2Title': 'GC-MS / ICP Carrier & Detector Gases',
-      'matrix.m2Spec': 'He 6.0 • Ar 5.0 • N₂ 5.5 • H₂ 5.0 | UHP Grade',
+      'matrix.m2Spec': 'He 6.0 | Ar 5.0 | N₂ 5.5 | H₂ 5.0 | UHP Grade',
       'matrix.m3Title': 'HSE 4-Gas Confined-Space Monitors',
       'matrix.m3Spec': 'CH₄ (50% LEL) + O₂ (18%) + CO + H₂S / N₂',
       'matrix.m4Title': 'High-Voltage SF₆ GIS Switchgear',
@@ -405,10 +405,10 @@
       'prod.h2': 'Featured & Complete Gas Catalog',
       'prod.desc': 'Filter by product group or search instantly by gas name, chemical formula, SKU (ALT-01..ALT-48), or any component CAS number (e.g., 7446-09-5, 7783-06-4, 10102-43-9) to inspect specs and generate printable COA / MSDS documents.',
       'prod.filterAll': 'All SKUs (48)',
-      'prod.filterG1': 'UHP Pure & Specialty (14)',
-      'prod.filterG2': 'Single-Gas in N₂ (19)',
-      'prod.filterG3': 'Ar / He / SF₆ Matrix (4)',
-      'prod.filterG4': 'Multi-Gas 2–4 Mix (11)',
+      'prod.filterG1': 'Single & Industrial Gases (14)',
+      'prod.filterG2': 'Nitrogen-Balanced Gases (19)',
+      'prod.filterG3': 'Ar, He & SF₆ Gases (4)',
+      'prod.filterG4': 'Multi-Component Mixtures (11)',
       'prod.searchPlaceholder': 'Search gas name, formula (NO, SO2, SF6, CH4), SKU, or CAS (7727-37-9)...',
       'prod.viewGrid': 'Card Grid',
       'prod.viewTable': 'Spec Table',
@@ -435,10 +435,10 @@
       'cyl.title': 'Passivated AA6061 Aluminum vs. High-Pressure Seamless Steel Cylinders',
       'cyl.desc': 'Selecting the right cylinder metallurgy directly governs ppm-level concentration stability for reactive species (NO, NO₂, SO₂, H₂S, NH₃, CO) across their 12–24 month shelf life.',
       'cyl.alTitle': 'Internal-Passivated AA6061-T6 Aluminum Cylinders',
-      'cyl.alSpec': 'Capacities: 1L • 2L • 4L • 5L • 8L • 10L • 15L | Fill Pressure: 100 – 150 bar',
+      'cyl.alSpec': 'Capacities: 1L | 2L | 4L | 5L | 8L | 10L | 15L | Fill Pressure: 100 – 150 bar',
       'cyl.alDesc': 'Proprietary internal polishing and chemical passivation eliminate wall adsorption of ppm reactive gases and prevent iron/nickel carbonyl formation in CO blends. Eligible for return inspection and eco-refilling.',
       'cyl.stTitle': '34CrMo4 High-Pressure Seamless Steel Cylinders',
-      'cyl.stSpec': 'Capacities: 10L • 40L • 47L | Fill Pressure: 150 – 200 bar',
+      'cyl.stSpec': 'Capacities: 10L | 40L | 47L | Fill Pressure: 150 – 200 bar',
       'cyl.stDesc': 'Engineered for high-volume UHP 5.0–6.0 pure carrier gases (N₂, Ar, He, O₂, H₂), IEC 60376 SF₆ switchgear charging, and centralized laboratory or plant manifold supply.',
 
       /* Section 3: Process (#process) */
@@ -503,7 +503,7 @@
 
       'cmp.title': 'Calibration Gas Supply Benchmark Comparison',
       'cmp.colCriteria': 'Technical & Operational Criterion',
-      'cmp.colAltara': 'Altara Gas Solutions',
+      'cmp.colAltara': 'Altara Khí Chuẩn',
       'cmp.colImport': 'Traditional Imported Calibration Gases',
       'cmp.r1C': 'Standard Delivery Lead Time',
       'cmp.r1A': '10 – 20 business days nationwide',
@@ -518,7 +518,7 @@
       'cmp.r4A': 'Custom ppm-to-% blending across N₂, Ar, He, Air & SF₆ matrices',
       'cmp.r4I': 'Restricted to stock blends or high MOQ surcharges for custom specs',
       'cmp.r5C': 'Metrological Traceability & Local Field Support',
-      'cmp.r5A': 'ISO/IEC 17025 • ISO 17034 • NIST COA + direct CGA/DIN & SS316L support',
+      'cmp.r5A': 'ISO/IEC 17025 | ISO 17034 | NIST COA + direct CGA/DIN & SS316L support',
       'cmp.r5I': 'Internationally certified, but slow technical RMA & valve adapter support',
 
       /* Section 6: Testimonials (#testimonials) */
@@ -564,13 +564,13 @@
       'ins.h2': 'Calibration Gas Guides & MSDS Safety',
       'ins.desc': 'Practical engineering references for CEMS operators, chromatography analysts, and EHS compliance officers.',
       'ins.readBtn': 'Read Technical Guide',
-      'ins.a1Tag': 'CEMS PROTOCOL • 6 MIN READ',
+      'ins.a1Tag': 'CEMS PROTOCOL | 6 MIN READ',
       'ins.a1Title': 'CEMS Zero/Span Calibration Best Practices & Dry-Purge Techniques Against Moisture',
       'ins.a1Excerpt': 'Selecting 80% Full-Scale spans, purging dead-volume air from regulator bonnets to stop NO→NO₂ oxidation, and protecting optical benches.',
-      'ins.a2Tag': 'REGULATOR METALLURGY • 5 MIN READ',
+      'ins.a2Tag': 'REGULATOR METALLURGY | 5 MIN READ',
       'ins.a2Title': 'Selecting SS316L Stainless Steel vs. C36000 Brass Regulators for Reactive Gases',
       'ins.a2Excerpt': 'Why brass regulators cause up to 30% ppm adsorption drift on H₂S, SO₂, NO, and NH₃, and why welded SS316L diaphragms outperform elastomer seals.',
-      'ins.a3Tag': 'GHS SAFETY & STORAGE • 5 MIN READ',
+      'ins.a3Tag': 'GHS SAFETY & STORAGE | 5 MIN READ',
       'ins.a3Title': 'Maintaining 3–5 Bar Residual Pressure in AA6061 Cylinders & Decoding 16-Section MSDS',
       'ins.a3Excerpt': 'Positive-pressure backflow prevention, hydrocarbon dew-point storage temperatures, and interpreting GHS02–GHS09 hazard pictograms.',
 
@@ -595,7 +595,7 @@
       'foot.fPhonePh': 'e.g. 09xx xxx xxx',
       'foot.fGasPh': 'e.g. ALT-41 (NO/CO/SO2 in N2) 8L Aluminum...',
       'foot.fSubmit': 'Compile Demo RFQ Summary',
-      'foot.copyright': '© 2026 Altara Gas Solutions. All rights reserved. Technical Demo Interface — Built to ISO Metrology & GHS Information Compliance.',
+      'foot.copyright': '© 2026 Altara Khí Chuẩn. All rights reserved. Technical Demo Interface — Built to ISO Metrology & GHS Information Compliance.',
 
       /* Floating Dock */
       'dock.call': 'Call Engineering: 0789 843 819',
@@ -628,7 +628,7 @@
       'cmd.title': 'Global 48-SKU Gas, Formula & CAS Command Palette',
       'cmd.placeholder': 'Type CAS number (7782-44-7, 7446-09-5...), formula (SF6, H2S, NO), or ALT-...',
       'cmd.popular': 'Popular quick lookups:',
-      'cmd.hint': 'Press ESC to close • Click any SKU to inspect full specs, COA & GHS MSDS',
+      'cmd.hint': 'Press ESC to close | Click any SKU to inspect full specs, COA & GHS MSDS',
 
       /* Demo Quote Modal */
       'qmod.badge': 'DEMO PREVIEW MODE — INTERACTIVE RFQ CONFIGURATOR',
@@ -707,8 +707,8 @@
       id: 'guide-cems',
       tagVi: 'QUY TRÌNH HIỆU CHUẨN TRẠM CEMS',
       tagEn: 'CEMS CALIBRATION PROTOCOL',
-      readTimeVi: '6 phút đọc • Tiêu chuẩn vận hành CEMS',
-      readTimeEn: '6 min read • CEMS Engineering Practice',
+      readTimeVi: '6 phút đọc | Tiêu chuẩn vận hành CEMS',
+      readTimeEn: '6 min read | CEMS Engineering Practice',
       titleVi: 'Quy Trình Hiệu Chuẩn Zero / Span Trạm CEMS & Kỹ Thuật Xả Purge Chống Ẩm Đường Ống',
       titleEn: 'CEMS Zero/Span Calibration Best Practices & Dry-Purge Techniques Against Moisture',
       relatedGroup: 'multigas',
@@ -745,8 +745,8 @@
       id: 'guide-regulator',
       tagVi: 'VẬT LIỆU VAN GIẢM ÁP',
       tagEn: 'REGULATOR METALLURGY',
-      readTimeVi: '5 phút đọc • Tương thích hóa học',
-      readTimeEn: '5 min read • Chemical Compatibility',
+      readTimeVi: '5 phút đọc | Tương thích hóa học',
+      readTimeEn: '5 min read | Chemical Compatibility',
       titleVi: 'Cách Chọn Van Giảm Áp Inox SS316L vs Đồng Thau C36000 Theo Từng Nhóm Khí Hoạt Tính',
       titleEn: 'Selecting SS316L Stainless Steel vs. C36000 Brass Regulators for Reactive Gases',
       relatedGroup: 'n2-single',
@@ -783,8 +783,8 @@
       id: 'guide-msds',
       tagVi: 'AN TOÀN KHO KHÍ & GHS MSDS',
       tagEn: 'CYLINDER STORAGE & GHS MSDS',
-      readTimeVi: '5 phút đọc • Quy chuẩn HSE',
-      readTimeEn: '5 min read • EHS Compliance',
+      readTimeVi: '5 phút đọc | Quy chuẩn HSE',
+      readTimeEn: '5 min read | EHS Compliance',
       titleVi: 'Quy Tắc Duy Trì Áp Suất Dư 3–5 Bar Bình Nhôm AA6061 & Cách Đọc Nhanh MSDS 16 Mục',
       titleEn: 'Maintaining 3–5 Bar Residual Pressure in AA6061 Cylinders & Decoding 16-Section MSDS',
       relatedGroup: 'pure-industrial',
@@ -799,7 +799,7 @@
         },
         {
           h: '3. 4 Mục trọng yếu cần tra cứu ngay trên Bảng MSDS 16 Mục chuẩn GHS',
-          p: 'Trên mỗi hồ sơ MSDS 16 mục đi kèm bình khí Altara Gas Solutions, cán bộ HSE cần lưu ý nhanh: Mục 2 (Nhận diện nguy hại & hình đồ GHS02–GHS09, câu cảnh báo H/P); Mục 7 & 8 (Điều kiện thông gió kho, ngưỡng tiếp xúc nghề nghiệp TWA/STEL và trang bị PPE/SCBA); Mục 10 (Tính tương thích vật liệu & chất cần tránh — ví dụ O₂ kỵ dầu mỡ, NH₃ kỵ đồng); và Mục 14 (Mã vận chuyển hàng nguy hiểm UN Number & Class 2.1 / 2.2 / 2.3).'
+          p: 'Trên mỗi hồ sơ MSDS 16 mục đi kèm bình khí Altara Khí Chuẩn, cán bộ HSE cần lưu ý nhanh: Mục 2 (Nhận diện nguy hại & hình đồ GHS02–GHS09, câu cảnh báo H/P); Mục 7 & 8 (Điều kiện thông gió kho, ngưỡng tiếp xúc nghề nghiệp TWA/STEL và trang bị PPE/SCBA); Mục 10 (Tính tương thích vật liệu & chất cần tránh — ví dụ O₂ kỵ dầu mỡ, NH₃ kỵ đồng); và Mục 14 (Mã vận chuyển hàng nguy hiểm UN Number & Class 2.1 / 2.2 / 2.3).'
         }
       ],
       sectionsEn: [
@@ -813,7 +813,7 @@
         },
         {
           h: '3. Four Critical Checkpoints in Your 16-Section GHS MSDS',
-          p: 'Every Altara Gas Solutions shipment includes a 16-section GHS MSDS. Field EHS teams should prioritize: Section 2 (GHS02–GHS09 pictograms & H/P statements); Sections 7 & 8 (Ventilation, occupational exposure limits TWA/STEL, and SCBA/PPE rules); Section 10 (Material incompatibilities — e.g., zero oil for O₂, zero copper for NH₃); and Section 14 (UN Dangerous Goods Number & ADR/IMDG Class 2.1 / 2.2 / 2.3).'
+          p: 'Every Altara Khí Chuẩn shipment includes a 16-section GHS MSDS. Field EHS teams should prioritize: Section 2 (GHS02–GHS09 pictograms & H/P statements); Sections 7 & 8 (Ventilation, occupational exposure limits TWA/STEL, and SCBA/PPE rules); Section 10 (Material incompatibilities — e.g., zero oil for O₂, zero copper for NH₃); and Section 14 (UN Dangerous Goods Number & ADR/IMDG Class 2.1 / 2.2 / 2.3).'
         }
       ]
     }

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ALTARA GAS SOLUTIONS — 48-SKU MASTER METROLOGY & CHEMICAL CATALOG
+   ALTARA KHÍ CHUẨN — 48-SKU MASTER METROLOGY & CHEMICAL CATALOG
    Standards: ISO/IEC 17025:2017 | ISO 17034:2017 | ISO 6142-1 | NIST Traceable
    Zero-CORS compatible standard browser script (file:// & GitHub Pages ready)
    ========================================================================== */
@@ -13,12 +13,12 @@
       count: 14,
       sttRange: 'STT 01–14',
       image: 'assets/images/cat-pure-gas.jpg',
-      nameVi: 'Khí Tinh Khiết & Khí Công Nghiệp Đặc Chủng',
-      nameEn: 'UHP Pure & Specialty Industrial Gases',
-      shortVi: 'Khí tinh khiết & Công nghiệp',
-      shortEn: 'Pure & Specialty Gases',
-      descVi: 'Khí siêu tinh khiết UHP 5.0–6.0 (99.999%–99.9999%) làm khí mang sắc ký GC/ICP, khí laser, cách điện GIS SF₆ và hóa chất khí đặc chủng.',
-      descEn: 'Ultra-high purity UHP 5.0–6.0 (99.999%–99.9999%) carrier gases for GC/ICP, laser gases, GIS SF₆ insulation, and specialty process gases.',
+      nameVi: 'Khí Đơn & Khí Công Nghiệp',
+      nameEn: 'Single & Industrial Gases',
+      shortVi: 'Khí đơn & Khí công nghiệp',
+      shortEn: 'Single & Industrial Gases',
+      descVi: 'Các loại khí đơn và khí công nghiệp phục vụ phân tích phòng Lab (GC/ICP), khí laser, cách điện GIS SF₆ và các ứng dụng công nghiệp đặc chủng.',
+      descEn: 'Single and industrial gases for analytical laboratories (GC/ICP), laser applications, GIS SF₆ insulation, and specialty industrial processes.',
       accent: 'cyan'
     },
     {
@@ -27,10 +27,10 @@
       count: 19,
       sttRange: 'STT 15–33',
       image: 'assets/images/cat-n2-single.jpg',
-      nameVi: 'Khí Chuẩn Đơn Thành Phần Nền Khí Nitơ (N₂)',
-      nameEn: 'Single-Component Calibration Gases in N₂ Balance',
-      shortVi: 'Khí chuẩn đơn nền N₂',
-      shortEn: 'Single-Gas in N₂',
+      nameVi: 'Khí Chuẩn Nền Nitơ (N₂)',
+      nameEn: 'Nitrogen-Balanced Calibration Gases',
+      shortVi: 'Khí chuẩn nền Nitơ (N₂)',
+      shortEn: 'Nitrogen-Balanced Gases',
       descVi: 'Chuẩn Zero & Span đơn cấu tử pha trộn trọng lượng ISO 6142-1 trong vỏ bình nhôm thụ động hóa AA6061 cho trạm CEMS, đầu dò khí độc & phân tích Hydrocarbon.',
       descEn: 'ISO 6142-1 gravimetric single-component Zero & Span standards in passivated AA6061 aluminum cylinders for CEMS, toxic gas sensors, and HC analysis.',
       accent: 'gold'
@@ -41,10 +41,10 @@
       count: 4,
       sttRange: 'STT 36–39',
       image: 'assets/images/cat-ar-he-sf6.jpg',
-      nameVi: 'Khí Chuẩn Nền Khí Hiếm Argon / Helium / SF₆',
-      nameEn: 'Calibration Mixtures in Argon / Helium / SF₆ Balance',
-      shortVi: 'Khí chuẩn nền Ar / He / SF₆',
-      shortEn: 'Ar / He / SF₆ Mixtures',
+      nameVi: 'Khí Chuẩn Nền Argon, Helium & SF₆',
+      nameEn: 'Argon, Helium & SF₆ Calibration Gases',
+      shortVi: 'Khí chuẩn nền Ar, He & SF₆',
+      shortEn: 'Ar, He & SF₆ Gases',
       descVi: 'Hỗn hợp khí chuẩn chuyên sâu trên nền khí trơ Argon, Helium và SF₆ phục vụ kiểm định máy phân tích sản phẩm phân hủy GIS cao thế, nhiệt luyện & nghiên cứu.',
       descEn: 'Specialized binary and ternary calibration standards in Argon, Helium, and SF₆ matrices for high-voltage GIS decomposition analyzers and R&D.',
       accent: 'emerald'
@@ -55,10 +55,10 @@
       count: 11,
       sttRange: 'STT 34–35 & 40–48',
       image: 'assets/images/cat-multigas-mix.jpg',
-      nameVi: 'Khí Chuẩn Hỗn Hợp Đa Thành Phần (2 – 4 Khí)',
-      nameEn: 'Multi-Component Calibration Mixtures (2 – 4 Gases)',
-      shortVi: 'Khí chuẩn đa thành phần',
-      shortEn: 'Multi-Gas Mixtures (2–4)',
+      nameVi: 'Khí Chuẩn Hỗn Hợp Đa Thành Phần',
+      nameEn: 'Multi-Component Calibration Mixtures',
+      shortVi: 'Khí chuẩn hỗn hợp đa thành phần',
+      shortEn: 'Multi-Component Mixtures',
       descVi: 'Tổ hợp 2, 3 và 4 khí tích hợp trong 1 bình nhôm chuẩn (NO/NO₂/SO₂/CO/O₂ cho CEMS & CH₄/O₂/CO/H₂S cho máy đo an toàn HSE 4-khí cầm tay).',
       descEn: 'Integrated 2-, 3-, and 4-gas standards in a single passivated cylinder for CEMS stack analyzers and portable 4-gas HSE confined-space detectors.',
       accent: 'amber'
